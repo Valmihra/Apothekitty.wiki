@@ -6,7 +6,7 @@ In this section, the player’s goal is to fill in a Diagnosis Sheet for their c
 
 The Diagnosis Sheet automatically contains the basic client information and ailment selected by the player. Players need to fill in the section below this, which details the plan for treatment. The player comes up with a “recipe” for a treatment that would logically help with the client’s ailment. Hints in the ailment’s associated Grimoire entry will give players everything they need to fill it in. 
 
-> For more information about the Diagnosis Sheet, click [here](https://github.com/Valmihra/Apothekitty.wiki.git). 
+> For more information about the Diagnosis Sheet, click [here](https://github.com/Valmihra/Apothekitty/wiki/Mechanics-The-Diagnosis-Sheet). 
 
 ### Foraging for Ingredients
 
