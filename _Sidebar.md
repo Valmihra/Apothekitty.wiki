@@ -1,6 +1,7 @@
 * [Home](https://github.com/Valmihra/Apothekitty/wiki)
 * [Game Summary](https://github.com/Valmihra/Apothekitty/wiki/Game-Summary)
-* [Mechanics](https://github.com/Valmihra/Apothekitty/wiki/Mechanics)
+* [Mechanics](https://github.com/Valmihra/Apothekitty/wiki/Mechanics)  
+&emsp; - [The Diagnosis Sheet](https://github.com/Valmihra/Apothekitty/wiki/The-Diagnosis-Sheet)
 * [Flowcharts](https://github.com/Valmihra/Apothekitty/wiki/Flowcharts)
 * [Story](https://github.com/Valmihra/Apothekitty/wiki/Story)
 * [Asset List](https://github.com/Valmihra/Apothekitty/wiki/Asset-List)
