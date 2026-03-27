@@ -15,7 +15,7 @@ This section of the game functions as an eye-spy level that the player can navig
 Players will need to use what they know to find the correct plants for each section of the treatment. They will have access to the Herbalist’s Guide and the information in the Diagnosis Sheet, and can take cuttings of any sprite in the scene – but should choose wisely, as their inventory (satchel) only has room for 5 ingredients (the maximum number of ingredients possible in a single treatment).
 There is a crafting/brewing station near the start of the area that players can put their satchels on when they are finished foraging. Dragging the items into the correct slots at this station finalizes the treatment and sends the player into the summary/end of day phase. 
 
-> For more information about Foraging for Ingredients, click [here | LINKS TO SEPARATE PAGE](url). 
+> For more information about Foraging for Ingredients, click [[here|Foraging-For-Ingredients]]. 
 
 ***
 ## Movement
