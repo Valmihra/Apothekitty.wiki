@@ -1,5 +1,3 @@
-# The Diagnosis Sheet
-
 ## Game Scene Breakdown
 ### Basic Information
 Camera Mode/Perspective &nbsp;&nbsp;&nbsp;&nbsp; FIRST PERSON, 2D  
