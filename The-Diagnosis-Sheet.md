@@ -8,7 +8,7 @@ Visually, the screen in this section is like Papers, Please. UI elements are des
 
 ***
 
-### Mechanic Explanation
+## Mechanic Explanation
 In this section, the player’s goal is to fill in a diagnosis sheet for their client(s). To do this, they must read the client’s letter and flip through the Grimoire to find a description that matches the client’s symptoms. Once they’ve found a match, they can select that entry by clicking on it, which then brings out the diagnosis sheet to fill in.
 
 The Diagnosis Sheet automatically fills out with the basic client information and ailment selected by the player. Below this section is the treatment plan, which is what must be filled in. Here, the player comes up with a “recipe” for a treatment that would logically help with the client’s ailment. Hints in the ailment’s grimoire entry will give players everything they need to fill it in. 
