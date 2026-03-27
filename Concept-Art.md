@@ -1,5 +1,6 @@
 ## Character Concepts
-(insert here)
+<img width="822" height="512" alt="Early Concept" src="https://github.com/user-attachments/assets/73a1e967-b288-45fd-80ff-8139d58379d6" />
+
 ***
 ## Background Concepts
 (insert here, menu screen backgrounds included)
@@ -8,5 +9,5 @@
 (insert here)
 ***
 ## UI Concepts
-<img width="2732" height="2048" alt="Diagnosis 1" src="https://github.com/user-attachments/assets/37b8a840-64cb-4ff8-8f9e-836a279381c5" />
-<img width="2732" height="2048" alt="Diagnosis 2" src="https://github.com/user-attachments/assets/931c2fa7-54f5-4875-93e6-361592800c84" />
+<img width="683" height="512" alt="Diagnosis 1" src="https://github.com/user-attachments/assets/16afaaff-3874-4496-ad04-fb4b5836058f" />
+<img width="683" height="512" alt="Diagnosis 2" src="https://github.com/user-attachments/assets/34341140-1cbe-49ff-a9f9-d0861ad9046f" />
