@@ -9,5 +9,6 @@
 (insert here)
 ***
 ## UI Concepts
+Phase 1 - Diagnosis
 <img width="683" height="512" alt="Diagnosis 1" src="https://github.com/user-attachments/assets/16afaaff-3874-4496-ad04-fb4b5836058f" />
 <img width="683" height="512" alt="Diagnosis 2" src="https://github.com/user-attachments/assets/34341140-1cbe-49ff-a9f9-d0861ad9046f" />
