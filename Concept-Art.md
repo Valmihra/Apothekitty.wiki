@@ -3,7 +3,7 @@
 <img width="822" height="512" alt="Early Concept" src="https://github.com/user-attachments/assets/73a1e967-b288-45fd-80ff-8139d58379d6" />
 
 ### NPCs
-<img width="1092" height="717" alt="NPCs 1" src="https://github.com/user-attachments/assets/6200c11c-adc4-47a3-b790-1be2b7cafea6" />
+<img width="936" height="614" alt="NPCs 1" src="https://github.com/user-attachments/assets/6200c11c-adc4-47a3-b790-1be2b7cafea6" />
 
 ***
 ## Background Concepts
