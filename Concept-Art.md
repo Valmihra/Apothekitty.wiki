@@ -24,3 +24,4 @@
 <img width="683" height="512" alt="Foraging 2" src="https://github.com/user-attachments/assets/e8007cac-3b7c-459a-ac60-cd6cbd0bb285" />
 <img width="683" height="512" alt="Foraging 3" src="https://github.com/user-attachments/assets/e6f82d89-24eb-4164-8c17-0ebd085f15e5" />
 <img width="683" height="512" alt="Foraging 4" src="https://github.com/user-attachments/assets/9be8751d-fad6-4ebb-a3a6-8e0b720452b6" />
+<img width="2048" height="1536" alt="IMG_5940" src="https://github.com/user-attachments/assets/e9c543f7-3ac3-4b7f-9757-4a600c811e6a" />
