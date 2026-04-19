@@ -4,7 +4,7 @@
 - [Asset List](https://github.com/Valmihra/Apothekitty/wiki/Asset-List)
 ***
 ## Testing
-(summary of how testing will be/was conducted?) [Link]() to Testing data here.
+(summary of how testing will be/was conducted?) [Link](https://github.com/Valmihra/Apothekitty/wiki/Testing) to Testing data here.
 ***
 ## Post Mortems
-[Link]() to Post Mortems
+[Link](https://github.com/Valmihra/Apothekitty/wiki/Post-Mortems) to Post Mortems
