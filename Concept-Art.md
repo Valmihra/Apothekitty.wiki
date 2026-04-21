@@ -1,3 +1,5 @@
+
+<img width="2048" height="1536" alt="IMG_5969" src="https://github.com/user-attachments/assets/2ab6ff27-0fa3-436d-8019-4208ed237481" />
 ## Character Concepts
 ### Protagonist
 <img width="822" height="512" alt="Early Concept" src="https://github.com/user-attachments/assets/73a1e967-b288-45fd-80ff-8139d58379d6" />
