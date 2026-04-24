@@ -1,32 +1,48 @@
 
-<img width="2048" height="1536" alt="IMG_5969" src="https://github.com/user-attachments/assets/2ab6ff27-0fa3-436d-8019-4208ed237481" />
 ## Character Concepts
 ### Protagonist
-<img width="822" height="512" alt="Early Concept" src="https://github.com/user-attachments/assets/73a1e967-b288-45fd-80ff-8139d58379d6" />
+<img width="1150" height="669" alt="Early Concept" src="https://github.com/user-attachments/assets/93afab23-26d9-4c3c-b93d-92f4c2847d85" />
+<img width="1004" height="753" alt="IMG_5911" src="https://github.com/user-attachments/assets/fcdc28d3-0006-4819-964e-c65217347f8a" />
+<img width="1004" height="753" alt="IMG_5912" src="https://github.com/user-attachments/assets/df4b7566-234a-47ae-880f-770d58de8563" />
+<img width="1004" height="753" alt="IMG_5918" src="https://github.com/user-attachments/assets/1c249043-43bc-4d01-b0f9-c2cb0773d1a4" />
+
 
 ### NPCs
-<img width="936" height="614" alt="NPCs 1" src="https://github.com/user-attachments/assets/6200c11c-adc4-47a3-b790-1be2b7cafea6" />
+<img width="1092" height="717" alt="NPC1" src="https://github.com/user-attachments/assets/1fda1118-9530-4b7e-ba85-0382cd4bc04b" />
+<img width="1024" height="511" alt="Barry Portraits" src="https://github.com/user-attachments/assets/b44a2f10-e066-4d28-b593-dc839850afa5" />
+<img width="1024" height="511" alt="Arabella Portraits" src="https://github.com/user-attachments/assets/a9534217-733a-4d12-9a65-b28df112b531" />
+
 
 ***
 ## Background Concepts
 (insert here, menu screen backgrounds included)
 ***
 ## Item/Objects Concepts
-(insert here)
+<img width="1004" height="756" alt="IMG_5940" src="https://github.com/user-attachments/assets/e9c543f7-3ac3-4b7f-9757-4a600c811e6a" />
+
 ***
 ## UI Concepts
-### Phase 1 - Diagnosis
+In the beginning, we planned to split Apothekitty's core game loop into three phases: diagnosis, foraging, and curing. These phases would take place in separate scenes, both inside and outside the apothecary. This idea was changed so that all gameplay takes place inside the apothecary. Phases are now "views" that the player can switch between in a single scene. 
+### Phase 1 - Diagnosis (Old)
 
-<img width="683" height="512" alt="Diagnosis 1" src="https://github.com/user-attachments/assets/16afaaff-3874-4496-ad04-fb4b5836058f" />
-<img width="683" height="512" alt="Diagnosis 2" src="https://github.com/user-attachments/assets/34341140-1cbe-49ff-a9f9-d0861ad9046f" />
+<img width="956" height="717" alt="Diagnosis1" src="https://github.com/user-attachments/assets/844ec1c0-ef26-4e07-ad9e-02e78c4bdd88" />
+<img width="956" height="717" alt="Diagnosis2" src="https://github.com/user-attachments/assets/126ad090-a31a-48f7-8877-5e00885c5475" />
 
-### Phase 2 - Foraging
+### Phase 2 - Foraging (Old)
+Before changing the game's format, the second phase took place in a forest. Players would traverse a side-scrolling, point-and-click style level to pick five ingredients to make into a potion to cure the client.
 
-<img width="683" height="512" alt="Foraging 1" src="https://github.com/user-attachments/assets/960e29ef-a602-4be8-add0-f6f46d5dcfb3" />
-<img width="683" height="512" alt="Foraging 2" src="https://github.com/user-attachments/assets/e8007cac-3b7c-459a-ac60-cd6cbd0bb285" />
-<img width="683" height="512" alt="Foraging 3" src="https://github.com/user-attachments/assets/e6f82d89-24eb-4164-8c17-0ebd085f15e5" />
-<img width="683" height="512" alt="Foraging 4" src="https://github.com/user-attachments/assets/9be8751d-fad6-4ebb-a3a6-8e0b720452b6" />
-<img width="2048" height="1536" alt="IMG_5940" src="https://github.com/user-attachments/assets/e9c543f7-3ac3-4b7f-9757-4a600c811e6a" />
-<img width="2048" height="1536" alt="IMG_5911" src="https://github.com/user-attachments/assets/fcdc28d3-0006-4819-964e-c65217347f8a" />
-<img width="2048" height="1536" alt="IMG_5912" src="https://github.com/user-attachments/assets/df4b7566-234a-47ae-880f-770d58de8563" />
-<img width="2048" height="1536" alt="IMG_5918" src="https://github.com/user-attachments/assets/1c249043-43bc-4d01-b0f9-c2cb0773d1a4" />
+<img width="956" height="717" alt="Foraging1" src="https://github.com/user-attachments/assets/a9017b2c-cf9e-45ba-aae8-a43e7b5b59c6" />
+<img width="956" height="717" alt="Foraging2" src="https://github.com/user-attachments/assets/3fea2bd0-1ae6-4dbd-89bd-fe47bb7db7bc" />
+<img width="956" height="717" alt="Foraging3" src="https://github.com/user-attachments/assets/5138a5a0-5ccd-46c6-8e62-d15ea7aa037d" />
+<img width="956" height="717" alt="Foraging4" src="https://github.com/user-attachments/assets/d665c135-714b-4356-b5a0-7963336e4cc6" />
+
+### View 1 - Shop Window (Current)
+<img width="1152" height="648" alt="Window" src="https://github.com/user-attachments/assets/634466c0-fc4b-4046-be1f-a9874c1a783f" />
+
+### View 2 - Desk (Current)
+<img width="1152" height="648" alt="Desk" src="https://github.com/user-attachments/assets/918a7eeb-8ad5-43ed-8469-7d642bfb14ca" />
+<img width="1004" height="753" alt="IMG_5969" src="https://github.com/user-attachments/assets/2ab6ff27-0fa3-436d-8019-4208ed237481" />
+
+### View 3 - Herb Wall (Current)
+<img width="1152" height="648" alt="HerbWall1" src="https://github.com/user-attachments/assets/36a0c12e-8c5d-4fad-ab9b-52c210a06c54" />
+<img width="1152" height="648" alt="HerbWall2" src="https://github.com/user-attachments/assets/4b7b30c3-3312-483d-a360-e4b2670558e4" />
