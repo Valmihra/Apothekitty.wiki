@@ -35,3 +35,7 @@ Concepts with reference material includes
 ***
 ## Colour Palettes
 (of characters, and main game palette/"vibe")
+<img width="835" height="865" alt="image" src="https://github.com/user-attachments/assets/d040447b-2bf1-4034-acca-10422ed245f8" />
+<img width="766" height="755" alt="xxdfgaerhrtj" s
+<img width="2549" height="1379" alt="IMG_5957" src="https://github.com/user-attachments/assets/ba0d19af-0980-4d59-8b2e-30125974e033" />
+rc="https://github.com/user-attachments/assets/c13afe61-2e4b-4d04-b719-e57a62305ede" />
