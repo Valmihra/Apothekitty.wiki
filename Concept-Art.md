@@ -46,11 +46,11 @@ The first view is the shop window. Clients will greet the player, exchange a bri
 ### View 2 - Desk (Current)
 The second view is the desk. Here, players will find the patient form, which provides client details, a text description of their problem, and a field for entering a treatment plan. The Grimoire is now a small journal, which makes it draggable, adding some tactility for players.
 
-<img width="1152" height="648" alt="Desk" src="https://github.com/user-attachments/assets/918a7eeb-8ad5-43ed-8469-7d642bfb14ca" />
+<img width="933" height="525" alt="Desk" src="https://github.com/user-attachments/assets/918a7eeb-8ad5-43ed-8469-7d642bfb14ca" />
 <img width="1004" height="753" alt="IMG_5969" src="https://github.com/user-attachments/assets/2ab6ff27-0fa3-436d-8019-4208ed237481" />
 
 ### View 3 - Herb Wall (Current)
 The third view is the herb wall. Like the previous foraging phase, players drag 5 of 12 ingredients into their inventory to create a treatment. The drawers open to reveal the herbs inside. 
 
-<img width="1152" height="648" alt="HerbWall1" src="https://github.com/user-attachments/assets/36a0c12e-8c5d-4fad-ab9b-52c210a06c54" />
-<img width="1152" height="648" alt="HerbWall2" src="https://github.com/user-attachments/assets/4b7b30c3-3312-483d-a360-e4b2670558e4" />
+<img width="933" height="525" alt="HerbWall1" src="https://github.com/user-attachments/assets/36a0c12e-8c5d-4fad-ab9b-52c210a06c54" />
+<img width="933" height="525" alt="HerbWall2" src="https://github.com/user-attachments/assets/4b7b30c3-3312-483d-a360-e4b2670558e4" />
