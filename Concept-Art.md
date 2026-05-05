@@ -11,6 +11,8 @@
 <img width="1092" height="717" alt="NPC1" src="https://github.com/user-attachments/assets/1fda1118-9530-4b7e-ba85-0382cd4bc04b" />
 <img width="1024" height="511" alt="Barry Portraits" src="https://github.com/user-attachments/assets/b44a2f10-e066-4d28-b593-dc839850afa5" />
 <img width="1024" height="511" alt="Arabella Portraits" src="https://github.com/user-attachments/assets/a9534217-733a-4d12-9a65-b28df112b531" />
+<img width="1024" height="511" alt="Lawrence Portraits" src="https://github.com/user-attachments/assets/90f62e0e-5c90-4652-9a95-551908c38769" />
+
 
 
 ***
@@ -54,3 +56,12 @@ The third view is the herb wall. Like the previous foraging phase, players drag 
 
 <img width="933" height="525" alt="HerbWall1" src="https://github.com/user-attachments/assets/36a0c12e-8c5d-4fad-ab9b-52c210a06c54" />
 <img width="933" height="525" alt="HerbWall2" src="https://github.com/user-attachments/assets/4b7b30c3-3312-483d-a360-e4b2670558e4" />
+
+### Results Screen
+The results screen, which determines whether the player cured or did not cure the client. It includes a photo of the client's current state (indicating whether the ailment has taken over) and a short description.
+
+<img width="933" height="525" alt="Results1" src="https://github.com/user-attachments/assets/a7e2aa13-b83d-41e4-8764-906a9e4bd654" />
+<img width="933" height="525" alt="Results2" src="https://github.com/user-attachments/assets/d82a170c-074c-4a0f-bb3a-772d129c636b" />
+<img width="988" height="266" alt="Results3" src="https://github.com/user-attachments/assets/6ee61489-1459-4abe-aab9-c788907244cf" />
+
+
