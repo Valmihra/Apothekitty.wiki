@@ -22,21 +22,21 @@
 
 ***
 ## UI Concepts
-In the beginning, we planned to split Apothekitty's core game loop into three phases: diagnosis, foraging, and curing. These phases would take place in separate scenes, both inside and outside the apothecary. This idea was changed so that all gameplay takes place inside the apothecary. Phases are now "views" that the player can switch between (using on-screen arrows) in a single scene.
+In the beginning, we planned to split Apothekitty's core game loop into three phases: diagnosis, foraging, and curing. These phases would take place in separate scenes, both inside and outside the apothecary. This idea was changed mid-semester so that all gameplay takes place inside the apothecary. Phases are now "views" that the player can switch between (using on-screen arrows) in a single scene.
  
 ### Phase 1 - Diagnosis (Old)
 Phase 1, the diagnosis stage. In reference to the client's letter, players flip through the Grimoire to identify their ailment. After selecting the illness, they must choose two areas to treat (mind, body, spirit).
 
-<img width="956" height="717" alt="Diagnosis1" src="https://github.com/user-attachments/assets/844ec1c0-ef26-4e07-ad9e-02e78c4bdd88" />
-<img width="956" height="717" alt="Diagnosis2" src="https://github.com/user-attachments/assets/126ad090-a31a-48f7-8877-5e00885c5475" />
+<img width="860" height="645" alt="Diagnosis1" src="https://github.com/user-attachments/assets/844ec1c0-ef26-4e07-ad9e-02e78c4bdd88" />
+<img width="860" height="645" alt="Diagnosis2" src="https://github.com/user-attachments/assets/126ad090-a31a-48f7-8877-5e00885c5475" />
 
 ### Phase 2 - Foraging (Old)
 Before changing the game's format, the second phase took place in a forest. Players would traverse a side-scrolling, point-and-click style level, dragging 5 ingredients into their inventory to create a potion.
 
-<img width="956" height="717" alt="Foraging1" src="https://github.com/user-attachments/assets/a9017b2c-cf9e-45ba-aae8-a43e7b5b59c6" />
-<img width="956" height="717" alt="Foraging2" src="https://github.com/user-attachments/assets/3fea2bd0-1ae6-4dbd-89bd-fe47bb7db7bc" />
-<img width="956" height="717" alt="Foraging3" src="https://github.com/user-attachments/assets/5138a5a0-5ccd-46c6-8e62-d15ea7aa037d" />
-<img width="956" height="717" alt="Foraging4" src="https://github.com/user-attachments/assets/d665c135-714b-4356-b5a0-7963336e4cc6" />
+<img width="860" height="645" alt="Foraging1" src="https://github.com/user-attachments/assets/a9017b2c-cf9e-45ba-aae8-a43e7b5b59c6" />
+<img width="860" height="645" alt="Foraging2" src="https://github.com/user-attachments/assets/3fea2bd0-1ae6-4dbd-89bd-fe47bb7db7bc" />
+<img width="860" height="645" alt="Foraging3" src="https://github.com/user-attachments/assets/5138a5a0-5ccd-46c6-8e62-d15ea7aa037d" />
+<img width="860" height="645" alt="Foraging4" src="https://github.com/user-attachments/assets/d665c135-714b-4356-b5a0-7963336e4cc6" />
 
 ### View 1 - Shop Window (Current)
 The first view is the shop window. Clients will greet the player, exchange a brief dialogue, and hand in their patient form. This view features character portraits that players can use as visual references to identify ailments.
@@ -47,7 +47,7 @@ The first view is the shop window. Clients will greet the player, exchange a bri
 The second view is the desk. Here, players will find the patient form, which provides client details, a text description of their problem, and a field for entering a treatment plan. The Grimoire is now a small journal, which makes it draggable, adding some tactility for players.
 
 <img width="933" height="525" alt="Desk" src="https://github.com/user-attachments/assets/918a7eeb-8ad5-43ed-8469-7d642bfb14ca" />
-<img width="1004" height="753" alt="IMG_5969" src="https://github.com/user-attachments/assets/2ab6ff27-0fa3-436d-8019-4208ed237481" />
+<img width="944" height="708" alt="IMG_5969" src="https://github.com/user-attachments/assets/2ab6ff27-0fa3-436d-8019-4208ed237481" />
 
 ### View 3 - Herb Wall (Current)
 The third view is the herb wall. Like the previous foraging phase, players drag 5 of 12 ingredients into their inventory to create a treatment. The drawers open to reveal the herbs inside. 
