@@ -41,7 +41,7 @@ Before changing the game's format, the second phase took place in a forest. Play
 ### View 1 - Shop Window (Current)
 The first view is the shop window. Clients will greet the player, exchange a brief dialogue, and hand in their patient form. This view features character portraits that players can use as visual references to identify ailments.
 
-<img width="1037" height="583" alt="Window" src="https://github.com/user-attachments/assets/634466c0-fc4b-4046-be1f-a9874c1a783f" />
+<img width="979" height="551" alt="Window" src="https://github.com/user-attachments/assets/634466c0-fc4b-4046-be1f-a9874c1a783f" />
 
 ### View 2 - Desk (Current)
 The second view is the desk. Here, players will find the patient form, which provides client details, a text description of their problem, and a field for entering a treatment plan. The Grimoire is now a small journal, which makes it draggable, adding some tactility for players.
