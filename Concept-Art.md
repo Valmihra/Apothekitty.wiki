@@ -1,19 +1,16 @@
 
 ## Character Concepts
 ### Protagonist
-<img width="1150" height="669" alt="Early Concept" src="https://github.com/user-attachments/assets/93afab23-26d9-4c3c-b93d-92f4c2847d85" />
+<img width="978" height="569" alt="Early Concept" src="https://github.com/user-attachments/assets/93afab23-26d9-4c3c-b93d-92f4c2847d85" />
 <img width="1004" height="753" alt="IMG_5911" src="https://github.com/user-attachments/assets/fcdc28d3-0006-4819-964e-c65217347f8a" />
 <img width="1004" height="753" alt="IMG_5912" src="https://github.com/user-attachments/assets/df4b7566-234a-47ae-880f-770d58de8563" />
 <img width="1004" height="753" alt="IMG_5918" src="https://github.com/user-attachments/assets/1c249043-43bc-4d01-b0f9-c2cb0773d1a4" />
 
-
 ### NPCs
-<img width="1092" height="717" alt="NPC1" src="https://github.com/user-attachments/assets/1fda1118-9530-4b7e-ba85-0382cd4bc04b" />
-<img width="1024" height="511" alt="Barry Portraits" src="https://github.com/user-attachments/assets/b44a2f10-e066-4d28-b593-dc839850afa5" />
-<img width="1024" height="511" alt="Arabella Portraits" src="https://github.com/user-attachments/assets/a9534217-733a-4d12-9a65-b28df112b531" />
-<img width="1024" height="511" alt="Lawrence Portraits" src="https://github.com/user-attachments/assets/90f62e0e-5c90-4652-9a95-551908c38769" />
-
-
+<img width="928" height="609" alt="NPC1" src="https://github.com/user-attachments/assets/1fda1118-9530-4b7e-ba85-0382cd4bc04b" />
+<img width="922" height="460" alt="Barry Portraits" src="https://github.com/user-attachments/assets/b44a2f10-e066-4d28-b593-dc839850afa5" />
+<img width="922" height="460" alt="Arabella Portraits" src="https://github.com/user-attachments/assets/a9534217-733a-4d12-9a65-b28df112b531" />
+<img width="922" height="460" alt="Lawrence Portraits" src="https://github.com/user-attachments/assets/90f62e0e-5c90-4652-9a95-551908c38769" />
 
 ***
 ## Background Concepts
