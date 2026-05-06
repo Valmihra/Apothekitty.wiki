@@ -21,7 +21,22 @@ Apothekitty follows the rounded-shape language used by many cozy games. Characte
 # Size Guide
 The game’s target aspect ratio is 16:9 (1920×1080). When illustrating mock-ups, UI elements, or assets, work on a canvas that is 2× the display size (3840×2160). Working at double the resolution ensures high-quality, flexible assets that will retain sharpness when downsized.
 
-Character portraits must be created at 2048×2048 with a transparent background (PNG). This resolution ensures clean downsizing to power-of-two (POT) sizes (typically 1024×1024) while preserving detail. Using smaller POT sizes (e.g., 512×512) may result in reduced clarity. Portraits can be scaled as needed within the engine for UI or in-game use. 
+Character portraits must be created at 2048×2048 with a transparent background (PNG). This resolution ensures clean downsizing to power-of-two (POT) sizes (typically 1024×1024) while preserving detail. Using smaller POT sizes (e.g., 512×512) may result in reduced clarity. Portraits can be scaled as needed within the engine for UI or in-game use.
+
+***
+# Pinterest
+Pinterest URL: https://au.pinterest.com/marsic0003/cre311-apothekitty-mood-board/
+
+**Keywords for collecting references:**
+
+* Cozy animals
+* Clothed animals
+* Cozy horror
+* Whimsical
+* Apothecary
+* Animal possession
+* Fictional herbs
+* Art Nouveau
 
 ***
 # Colour Palette
