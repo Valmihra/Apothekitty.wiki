@@ -1,5 +1,4 @@
-
-## Character Concepts
+# Character Concepts
 ### Protagonist
 <img width="978" height="569" alt="Early Concept" src="https://github.com/user-attachments/assets/93afab23-26d9-4c3c-b93d-92f4c2847d85" />
 <img width="1004" height="753" alt="IMG_5911" src="https://github.com/user-attachments/assets/fcdc28d3-0006-4819-964e-c65217347f8a" />
@@ -13,16 +12,17 @@
 <img width="922" height="460" alt="Lawrence Portraits" src="https://github.com/user-attachments/assets/90f62e0e-5c90-4652-9a95-551908c38769" />
 
 ***
-## Background Concepts
+# Background Concepts
 (insert here, menu screen backgrounds included)
+
 ***
-## Item/Ingredient Concepts
+# Item/Ingredient Concepts
 <img width="1004" height="756" alt="IMG_5940" src="https://github.com/user-attachments/assets/e9c543f7-3ac3-4b7f-9757-4a600c811e6a" />
 <img width="1015" height="508" alt="HerbConcepts1" src="https://github.com/user-attachments/assets/84be520d-8468-4242-9a58-1f54ad34d4eb" />
 <img width="1015" height="309" alt="HerbConcepts2" src="https://github.com/user-attachments/assets/8dee1fac-c632-41ce-a93f-bb465f543e9f" />
 
 ***
-## UI Concepts
+# UI Concepts
 In the beginning, we planned to split Apothekitty's core game loop into three phases: diagnosis, foraging, and curing. These phases would take place in separate scenes, both inside and outside the apothecary. This idea was changed mid-semester so that all gameplay takes place inside the apothecary. Phases are now "views" that the player can switch between (using on-screen arrows) in a single scene.
  
 ### Phase 1 - Diagnosis (Old)
