@@ -1,5 +1,9 @@
-## Art Style Inspiration
-(inspo (more moodboards?) from external material such as other games, series, etc.) 
+# Art Style
+### Cozy Horror
+**Keywords: Cozy, rounded, safe, soft, organic, clean, sharp, angular, unnerving.**
+
+Apothekitty follows the rounded-shape language used by many cozy games. Characters feature semi-chibi proportions, such as circular features, oversized eyes and heads, and soft silhouettes. Character designs should convey friendliness, approachability, and cuteness, to make the viewer feel comfortable. The ailments are what create the horror element. When illustrating illnesses, the focus should be on creating a juxtaposition. Use sharp edges, jagged lines, distorted anatomy, uncanny proportions, and high-contrast shading to break up the cute aesthetics. An example reference is listed below.  
+
 ***
 Style Guide Section - 
 Characters: General (NPCS + PC)
@@ -18,24 +22,15 @@ Credit: Gemma
 
 Art nouveau inspiration breakdown: there are multiple interpretations of this art movement, the specific one being drawn from Alphonse Mucha’s works. Key features are; floral and organic motifs, wispy and soft shape, lack of any sharp edges, feminine figures and isolations of the female form. Maximalistic in nature but the use of empty space is applied to create a framing effect. Mucha took inspiration for the line style from classic Japanese artists. Being thin, flowing and very watery as he took full advantage of the ink medium. While other artists were still mostly using water and oil paints during the same time period as him. 
 
-
 Design Processes Breakdown
 Achieving desired visual style: 
 Visual research and inspirations boards 
 Ideation sketches and breakdown notes of relevant visual references 
 Concepts with reference material includes
 
-
-
-
-
-
 ## Aesthetic Moodboards
 (highlighting the aesthetic of both different game locations/characters (player as primary focus?) and the aesthetic of the game as a whole)
 ***
-## Colour Palettes
-(of characters, and main game palette/"vibe")
-<img width="835" height="865" alt="image" src="https://github.com/user-attachments/assets/d040447b-2bf1-4034-acca-10422ed245f8" />
-<img width="766" height="755" alt="xxdfgaerhrtj" s
-<img width="2549" height="1379" alt="IMG_5957" src="https://github.com/user-attachments/assets/ba0d19af-0980-4d59-8b2e-30125974e033" />
-rc="https://github.com/user-attachments/assets/c13afe61-2e4b-4d04-b719-e57a62305ede" />
+# Colour Palette
+**Keywords: Earthy, natural, woodland, rustic, cozy, whimsical, desaturated.**
+
