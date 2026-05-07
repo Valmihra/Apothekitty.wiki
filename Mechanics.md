@@ -14,7 +14,7 @@ Once the player has filled out the Diagnosis Sheet, they must figure out which h
 
 The Herbalist’s Guide has a page for every property in the game; each page describes a physical trait shared by all plants that can be used for that specific purpose. Herbs are stored in drawers that can be opened and closed with a click. Likewise, the Herbalist’s Guide can be opened and closed by clicking on its icon on the screen. When the drawers are open, hovering the mouse over a herb will bring up its associated Herbalist’s Note. These entries give more detailed information about the selected herb. Players must use these descriptions to locate the herbs that make sense for the treatment, dragging and dropping them into their inventory. When they are satisfied with their combination, they can return to the client window and submit it to their client. Submitting their combination ends their time with that client, and once all clients for that day have been served, they proceed to the results screen.
 
-> For more information about Selecting Ingredients,, click [[here|Foraging-For-Ingredients]]. 
+> For more information about Selecting Ingredients, click [[here|Foraging-For-Ingredients]]. 
 
 ***
 ## Interactions
@@ -100,20 +100,12 @@ This information should enhance this section's riddle, some examples are:
 * Whether the herb affects creatures with a certain diet
 * Whether the herb is safe to be consumed depending on the size of the creature
 
-### Crafting Interface
-This UI is designed to look like an alchemy lab of sorts. Once interacted with in the game world, a screen should open up with several elements for the player to interact with:
-* A spot for their opened satchel to sit in, with all the cuttings present
-* 5 slots corresponding to the function of each ingredient
-* A button that allows players to remove an ingredient from their inventory
-* A button that submits their selection to the client
-* An element functioning as a "button" that submits the current configuration as the treatment to be used
-> * (potentially also different interfaces to alter an ingredient depending on time limit?)
-
-This interface is how the player submits their "answer" for the second phase of each day. Once the player has put the ingredients into their slots and submitted their configuration, the player is sent into the end of day summary section.
-
 ### Inventory
 Unlocking at the Herb Wall, this UI keeps track of the cuttings taken by the player. It has five slots that are updated when the player drags a cutting from the herb drawer and drops it with their mouse over the inventory section. When this happens, the cutting's icon will be added to the first empty slot in the inventory, and the inventory script will update its contents to match.
 
 For better quality, the inventory should also include the following:
 * A button that allows players to remove an ingredient from their inventory
 * A button that automatically navigates to the client window and submits their selection to the client -- separate from the others, or calls a popup to double check with the player first!!
+
+### Submission Bell
+Once the player is happy with their chosen ingredients, they may submit their configuration by clicking on the bell. Upon submission, their choices are compared to the requirements for treating the actual ailment suffered by the client, and saved. If they have served all customers for the day, the player is sent into the end of day summary section, where they can see their results.
