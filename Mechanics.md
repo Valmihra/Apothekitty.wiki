@@ -2,24 +2,26 @@
 (Primary mechanics to focus on)
 
 ### The Diagnosis Sheet
-In this section, the player’s goal is to fill in a Diagnosis Sheet for their client(s). They must read the client’s letter and flip through the Grimoire to find a description that matches the client’s symptoms. They select a matching entry by clicking on it, which 'unlocks' the Diagnosis Sheet to fill in.
+In this section, the player’s goal is to fill in a Diagnosis Sheet for their client(s). They must read through their client’s form and flip through the Grimoire to find a description that matches the client’s symptoms. They select a matching entry by clicking on it, which 'unlocks' the Diagnosis Sheet to fill in.
 
 The Diagnosis Sheet automatically contains the basic client information and ailment selected by the player. Players need to fill in the section below this, which details the plan for treatment. The player comes up with a “recipe” for a treatment that would logically help with the client’s ailment. Hints in the ailment’s associated Grimoire entry will give players everything they need to fill it in. 
 
 > For more information about the Diagnosis Sheet, click [[here|The-Diagnosis-Sheet]]. 
 
-### Foraging for Ingredients
+### Selecting Ingredients
 
-This section of the game functions as an eye-spy level that the player can navigate through. Plant sprites are hidden in the environment for the player to find and interact with. Clicking on a plant will bring up a separate screen that magnifies the sprite, allowing for closer inspection. This screen gives the name of the plant, along with some information about its unique properties, which may impact its efficacy in the treatment. 
+Once the player has filled out the Diagnosis Sheet, they must figure out which herbs to prescribe to their client. Following submission, they gain access to the Herb Wall, a separate screen with drawers containing different herbs. Referring to the Diagnosis sheet's recipe, they will use the Herbalist’s Guide to identify plants with the required property (target or effect), and the Herbalist's Notes to discern whether individual plants are a valid match for the client's specific needs. This section of the game is a visual puzzle that relies on the player's understanding of the Herbalist's Guide.
 
-Players will need to use what they know to find the correct plants for each section of the treatment. They will have access to the Herbalist’s Guide and the information in the Diagnosis Sheet, and can take cuttings of any sprite in the scene – but should choose wisely, as their inventory (satchel) only has room for 5 ingredients (the maximum number of ingredients possible in a single treatment).
-There is a crafting/brewing station near the start of the area that players can put their satchels on when they are finished foraging. Dragging the items into the correct slots at this station finalizes the treatment and sends the player into the summary/end of day phase. 
+The Herbalist’s Guide has a page for every property in the game; each page describes a physical trait shared by all plants that can be used for that specific purpose. Herbs are stored in drawers that can be opened and closed with a click. Likewise, the Herbalist’s Guide can be opened and closed by clicking on its icon on the screen. When the drawers are open, hovering the mouse over a herb will bring up its associated Herbalist’s Note. These entries give more detailed information about the selected herb. Players must use these descriptions to locate the herbs that make sense for the treatment, dragging and dropping them into their inventory. When they are satisfied with their combination, they can return to the client window and submit it to their client. Submitting their combination ends their time with that client, and once all clients for that day have been served, they proceed to the results screen.
 
-> For more information about Foraging for Ingredients, click [[here|Foraging-For-Ingredients]]. 
+> For more information about Selecting Ingredients,, click [[here|Foraging-For-Ingredients]]. 
 
 ***
 ## Movement
 (of player, of items (if applicable), of npcs, etc.)
+After shifting focus to a more contained version of the game, 
+As of right now, movement in the game is limited, and any . NPCs pop up and disappear from the client window abruptly
+
 ***
 ## Interactions
 (that player can make with items, UI, etc.)
