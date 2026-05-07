@@ -5,10 +5,10 @@ To ensure that the code is readable and doesn't make anyone want to jump off a b
 This game uses PascalCase and camelCase, and utilises leading underscores in specific circumstances detailed below.
 
 **camelCase** - The first word is written in lowercase, but following words are set apart by capitalising their first letters.
-> Used for variables.
+* Used for variables.
 
 **PascalCase** - The first letter of each new word is capitalised.
-> Used for class names and function names.
+* Used for class names and function names.
 
 **Exceptions:**
 * The public instance of a singleton script uses PascalCase
