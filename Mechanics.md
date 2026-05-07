@@ -1,5 +1,6 @@
 ## Core Mechanics
 (Primary mechanics to focus on)
+Gameplay occurs between three main screens - the Client Window, the Desk, and the Herb Wall. These screens correspond to different aspects of treatment. The Client Window is where each day begins and ends. Here, players greet their clients, submit their treatments, and receive their results at the end of each day. The Desk is where the player manages papers on the screen and tries to diagnose the client with a specific ailment. Finally, the Herb Wall is where the player figures out which ingredients to use for their treatments. 
 
 ### The Diagnosis Sheet
 In this section, the player’s goal is to fill in a Diagnosis Sheet for their client(s). They must read through their client’s form and flip through the Grimoire to find a description that matches the client’s symptoms. They select a matching entry by clicking on it, which 'unlocks' the Diagnosis Sheet to fill in.
