@@ -1,5 +1,4 @@
 ## Core Mechanics
-(Primary mechanics to focus on)
 Gameplay occurs between three main screens - the Client Window, the Desk, and the Herb Wall. These screens correspond to different aspects of treatment. The Client Window is where each day begins and ends. Here, players greet their clients, submit their treatments, and receive their results at the end of each day. The Desk is where the player manages papers on the screen and tries to diagnose the client with a specific ailment. Finally, the Herb Wall is where the player figures out which ingredients to use for their treatments. 
 
 ### The Diagnosis Sheet
