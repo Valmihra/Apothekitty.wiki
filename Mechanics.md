@@ -17,20 +17,24 @@ The Herbalist’s Guide has a page for every property in the game; each page des
 > For more information about Selecting Ingredients,, click [[here|Foraging-For-Ingredients]]. 
 
 ***
-## Movement
-(of player, of items (if applicable), of npcs, etc.)
-After shifting focus to a more contained version of the game, 
-As of right now, movement in the game is limited, and any . NPCs pop up and disappear from the client window abruptly
-
-***
 ## Interactions
 (that player can make with items, UI, etc.)
+
+Players make progress in the game by interacting with UI elements. This is made possible through a combination of the following:
+* Point and Click
+* Drag and Drop
+* Hovering the Mouse over an element
+
+> [!NOTE]
+> Aside from the escape button, which is used to open up menus currently, the game is entirely playable using mouse only.
+> Could easily switch the escape button for a UI element in the scene if preferred!
+
 ***
 ## UI/UX
 (functions of UI displayed)
 
-### Client Letters
-This UI is designed to look like a letter from a client. As a rule, this UI includes dedicated spaces for:
+### Patient Forms
+This UI is designed to look like a 'new patient form' that the client has filled out. As a rule, this UI includes dedicated spaces for:
 * The client's name
 * Their species
 * A character portrait
@@ -62,7 +66,7 @@ The player compares the client's description with the information in these entri
 
 
 ### Diagnosis Sheet
-This UI is designed to look like another sheet of paper, this time more formal, collating all relevant information in an organised manner.
+This UI is designed to look like another formal sheet of paper, collating all relevant information in an organised manner.
 It has two main sections; one which is static and one which the player must fill out.
 The static section contains the key client information, as well as the ailment as selected by the player.
 
@@ -81,22 +85,35 @@ This is how players lock in their "answer" for the first phase of each day. It i
 ### Herbalist's Guide
 Similar to the Grimoire, the Herbalist's Guide is set up to look like a book. In conjunction with the finished Diagnosis Sheet from phase one, the Herbalist's Guide functions as a riddle that helps the player figure out which specific plants to use in their treatment.
 
-It is primarily static, and ordered by category. These categories are the same as the ones in the Diagnosis Sheet; ingredients that create an effect, ones that determine where to focus that effect, ones that enhance a treatment, and ones that invert an effect. It describes universal features shared by all plants in each category, which allows the player to seek out plants with those features and compare them to find the ideal ingredient.
+It is primarily static, with a page dedicated to each property in the game. These properties are the same as the ones in the Diagnosis Sheet; ingredients that create an effect, ones that determine where to focus that effect, ones that enhance a treatment, and ones that invert an effect. It describes universal features shared by all plants in each category, which allows the player to seek out plants with those features and compare them to find the ideal ingredient.
 
 > [!NOTE]
-> This UI could either be a single sheet with all the information on it, or perhaps a smaller sized book with entries for each category on separate pages. That way, it could be kept onscreen and flipped through while the plant is being inspected, allowing it to be visible at the same time as the Herbalist's Note.
+> Currently, this UI is set up as a smaller sized book with entries for each category on separate pages, but its actual location onscreen is not yet certain.
 
 ### Herbalist's Note
 This UI looks like a small scrap of paper that contains the information about individual plants when interacted with.
+When opening a drawer on the Herb Wall and hovering over the plant inside, it updates with the information related to that specific plant, including brief flavour text describing the plant, followed by information that can tell the player about its potential efficacy in certain treatment types.
+
+This information should enhance this section's riddle, some examples are: 
+* Whether the herb is safe to be consumed in combination with other specific herbs
+* Whether the herb alters/negates the effect of another property
+* Whether the herb affects creatures with a certain diet
+* Whether the herb is safe to be consumed depending on the size of the creature
 
 ### Crafting Interface
 This UI is designed to look like an alchemy lab of sorts. Once interacted with in the game world, a screen should open up with several elements for the player to interact with:
 * A spot for their opened satchel to sit in, with all the cuttings present
 * 5 slots corresponding to the function of each ingredient
+* A button that allows players to remove an ingredient from their inventory
+* A button that submits their selection to the client
 * An element functioning as a "button" that submits the current configuration as the treatment to be used
 > * (potentially also different interfaces to alter an ingredient depending on time limit?)
 
 This interface is how the player submits their "answer" for the second phase of each day. Once the player has put the ingredients into their slots and submitted their configuration, the player is sent into the end of day summary section.
 
-> ### Satchel (?)
-> This functions as a visualisation of the player's inventory, with five slots that are updated when the player takes cuttings.
+### Inventory
+Unlocking at the Herb Wall, this UI keeps track of the cuttings taken by the player. It has five slots that are updated when the player drags a cutting from the herb drawer and drops it with their mouse over the inventory section. When this happens, the cutting's icon will be added to the first empty slot in the inventory, and the inventory script will update its contents to match.
+
+For better quality, the inventory should also include the following:
+* A button that allows players to remove an ingredient from their inventory
+* A button that automatically navigates to the client window and submits their selection to the client -- separate from the others, or calls a popup to double check with the player first!!
