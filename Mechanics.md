@@ -14,7 +14,7 @@ Once the player has filled out the Diagnosis Sheet, they must figure out which h
 
 The Herbalist’s Guide has a page for every property in the game; each page describes a physical trait shared by all plants that can be used for that specific purpose. Herbs are stored in drawers that can be opened and closed with a click. Likewise, the Herbalist’s Guide can be opened and closed by clicking on its icon on the screen. When the drawers are open, hovering the mouse over a herb will bring up its associated Herbalist’s Note. These entries give more detailed information about the selected herb. Players must use these descriptions to locate the herbs that make sense for the treatment, dragging and dropping them into their inventory. When they are satisfied with their combination, they can return to the client window and submit it to their client. Submitting their combination ends their time with that client, and once all clients for that day have been served, they proceed to the results screen.
 
-> For more information about Selecting Ingredients, click [[here|Foraging-For-Ingredients]]. 
+> For more information about Selecting Ingredients, click [[here|Selecting-Ingredients]]. 
 
 ***
 ## Interactions
