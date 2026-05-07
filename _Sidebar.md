@@ -1,7 +1,7 @@
 * [Game Summary](https://github.com/Valmihra/Apothekitty/wiki/Game-Summary)
 * [Mechanics](https://github.com/Valmihra/Apothekitty/wiki/Mechanics)  
 &emsp; - [The Diagnosis Sheet](https://github.com/Valmihra/Apothekitty/wiki/The-Diagnosis-Sheet)  
-&emsp; - [Foraging for Ingredients](https://github.com/Valmihra/Apothekitty/wiki/Foraging-For-Ingredients)
+&emsp; - [Selecting Ingredients](https://github.com/Valmihra/Apothekitty/wiki/Selecting-Ingredients)
 * [Concept Art and Game Design](https://github.com/Valmihra/Apothekitty/wiki/Concept-Art-and-Game-Design)  
 &emsp; - [Story](https://github.com/Valmihra/Apothekitty/wiki/Story)  
 &emsp; - [Concept Art](https://github.com/Valmihra/Apothekitty/wiki/Concept-Art)
