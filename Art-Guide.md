@@ -40,8 +40,8 @@ Pinterest URL: https://au.pinterest.com/marsic0003/cre311-apothekitty-mood-board
 
 ***
 # Colour Palette
-**Keywords: Earthy, natural, woodland, rustic, cozy, whimsical, desaturated.**
+**Keywords: Earthy, natural, woodland, rustic, cozy, whimsical, desaturated, melancholic, eerie.**
 
-Here is a general palette for Apothekitty. Colours can be darkened or lightened as needed. There is no restriction on using only these colours, but colours chosen outside the palette must look cohesive.
+Featured below is Apothekitty's palette. The colour palette is composed of desaturated tones inspired by natural environments, creating a warm, inviting atmosphere that complements Apothekitty's cozy feel. The palette also complements the game's horror elements, with darker tones evoking shadows, rust, and decay. There is no restriction on using only these colours, but colours chosen outside of this palette must look cohesive and harmonious. The colours can also be lightened or darkened as needed. 
 
 <img width="424" height="486" alt="Palette" src="https://github.com/user-attachments/assets/81fbe4bb-1393-4523-b337-5e12f28af450" />
