@@ -1,4 +1,17 @@
 # Visual Inspiration
+### Medieval and Fairytale (Characters)
+The animals wear a variety of garments, ranging from eccentric medieval and fairytale-inspired attire to simpler, more recognisable clothing. A character’s outfit depends on their occupation, personality, and role within the story. Medieval and fairytale-inspired aesthetics are defined by frills, layered fabrics, and carefully chosen colour palettes. Natural materials such as wool, cotton, and leather are commonly used and layered in ways to suit the season. Details such as embroidery, corsetry, aprons, headwear, and engraved metal accents further reinforce the aesthetics. While interpretations of these styles vary across cultures, the version most closely aligned with the mood board draws from Germanic and Central European influences.
+
+<img width="822" height="543" alt="Moodboard1" src="https://github.com/user-attachments/assets/c1af720c-df93-4b13-98ad-007026065cd9" />
+
+Credit: Thalia
+
+### Art Nouveau (Environment)
+The environment leans toward an antique, Art Nouveau-inspired aesthetic. Key features include floral and organic motifs, soft lines, flowing shapes, and abundant natural life. Maximalism is central to Apothekitty's environmental storytelling. The apothecary should be filled with plants, candles, ornate lamps, books, and mismatched furniture. The player character has inherited the apothecary, and it should feel deeply lived in, like every object has its own story.
+
+<img width="892" height="483" alt="IMG_5957" src="https://github.com/user-attachments/assets/ba0d19af-0980-4d59-8b2e-30125974e033" />
+
+Credit: Gem
 
 ***
 # Art Style
@@ -34,9 +47,12 @@ Pinterest URL: https://au.pinterest.com/marsic0003/cre311-apothekitty-mood-board
 * Cozy horror
 * Whimsical
 * Apothecary
+* Apothecary aesthetic
 * Animal possession
 * Fictional herbs
 * Art Nouveau
+* Fairytale animals
+* Animals in medieval clothing (a long one but it works!)
 
 ***
 # Colour Palette
