@@ -24,14 +24,13 @@ When naming a variable or a function, use names that accurately reflect its purp
 **Exceptions:**
 You can use a single letter instead of a full name when using loops. 
 
-Please see below for a good example of letter casing and naming.
-<img width="552" height="607" alt="Coding Standard Example" src="https://github.com/user-attachments/assets/02154726-cbc2-4ff1-af1d-4fb792c559cb" />
-
-### Commenting
+### Final Notes
 Before each new function, add a comment that clearly describes its purpose.
 
-### Final Notes
 To keep the code smooth and reusable, wherever possible, break up the code into smaller scripts that only perform a single task/have a single responsibility.
+
+Please see below for a good example of letter casing and naming.
+<img width="552" height="607" alt="Coding Standard Example" src="https://github.com/user-attachments/assets/02154726-cbc2-4ff1-af1d-4fb792c559cb" />
 
 ***
 ## Issue Tracking
