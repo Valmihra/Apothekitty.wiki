@@ -9,7 +9,7 @@ Credit: Thalia
 ### Art Nouveau (Environment)
 The environment leans toward an antique, Art Nouveau-inspired aesthetic. Key features include floral and organic motifs, soft lines, flowing shapes, and abundant natural life. Maximalism is central to Apothekitty's environmental storytelling. The apothecary should be filled with plants, candles, ornate lamps, books, and mismatched furniture. The player character has inherited the apothecary, and it should feel deeply lived in, like every object has its own story.
 
-<img width="892" height="483" alt="IMG_5957" src="https://github.com/user-attachments/assets/ba0d19af-0980-4d59-8b2e-30125974e033" />
+<img width="829" height="575" alt="Moodboard2" src="https://github.com/user-attachments/assets/b52debda-bce5-45eb-bf47-962b1919908f" />
 
 Credit: Gem
 
@@ -18,7 +18,11 @@ Credit: Gem
 ### Cozy Horror
 **Keywords: Cozy, rounded, safe, soft, organic, clean, sharp, angular, unnerving.**
 
-Apothekitty follows the rounded-shape language used by many cozy games. Characters feature semi-chibi proportions, such as circular features, oversized eyes and heads, and soft silhouettes. Character designs should convey friendliness, approachability, and cuteness to make the viewer feel comfortable. The ailments are what create the horror element. When illustrating illnesses, the focus should be on creating a juxtaposition. Use sharp edges, jagged lines, distorted anatomy, uncanny proportions, and high-contrast shading to break up the cute aesthetics. An example reference is listed below.  
+Apothekitty follows the rounded-shape language used by many cozy games. Characters feature semi-chibi proportions, such as circular features, oversized eyes and heads, and soft silhouettes. Character designs should convey friendliness, approachability, and cuteness to make the viewer feel comfortable. The ailments are what create the horror element. When illustrating illnesses, the focus should be on creating a juxtaposition. Use sharp edges, jagged lines, distorted anatomy, uncanny proportions, and high-contrast shading to break up the cute aesthetics. An example reference is listed below.
+
+<img width="720" height="478" alt="HorrorReference" src="https://github.com/user-attachments/assets/9cdb3ef0-6d09-4e28-b0c3-0685698d1e60" />
+
+This reference is not a strict guideline, as some ailments may require different interpretations. Instead, it provides a general framework and a few ideas for how horror is depicted in Apothekitty.
 
 ***
 # How To
@@ -51,6 +55,7 @@ Pinterest URL: https://au.pinterest.com/marsic0003/cre311-apothekitty-mood-board
 * Animal possession
 * Fictional herbs
 * Art Nouveau
+* Art Nouveau interior
 * Fairytale animals
 * Animals in medieval clothing (a long one but it works!)
 
