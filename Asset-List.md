@@ -1,94 +1,92 @@
 ## Player
-•	dialogue portraits (neutral, happy, sad)
+•	Dialogue portraits (neutral, happy, sad)
 
 ## NPCs
-•	idle
+•	Idle
 
-•	leaving
+•	Leaving
 
-•	possessed
+•	Possessed
 
-•	dialogue portraits - (neutral, happy, sad/unwell, possessed)
+•	Dialogue portraits (neutral, happy, sad, unwell, possessed)
 
 ## Scene Objects, Backgrounds and Interactables
 
-### screen 1 desk: 
+### Screen 1 - Patient Window: 
 
-•	front desk 
+•	Curtain (open ver, closed ver)
 
-•	grimoire
+•	Desk
 
-•	npc patient ID
+•	Potion collection basket 
 
-•	diagnosis sheet
+•	Waiting area/outside background
 
-### screen 2 - ingredient cabinets: 
+### Screen 2 - Desk: 
 
-•	cabinets (open ver, closed ver) 
+•	Front desk 
 
-•	background wall
+•	Grimoire
 
-•	foreground hanging objects/plants/lights 
+•	NPC patient ID
 
-•	herb guide
+•	Diagnosis sheet
 
-•	herbs 
+### Screen 3 - Herb Wall: 
 
-### screen 3 - patient window: 
+•	Cabinets (open ver, closed ver) 
 
-•	curtain (open ver, closed ver)
+•	Background wall
 
-•	desk
+•	Foreground hanging objects/plants/lights 
 
-•	potion collection basket 
+•	Herb guide
 
-•	waiting area/outside background
+•	Herbs 
 
-### additional screens:
+### Additional screens:
 
-•	loading screen background
+•	Loading screen background
 
-•	main menu background
+•	Main menu background
 
-•	settings background
+•	Settings background
 
 ## UI
 
-### screen 1: desk
+### Screen 1 - Patient Window:
 
-•	mouse icon
+•	Results box 
 
-### screen 2: herb cabinet
+•	Potions (mind ver, body ver, spirit ver)
 
-•	item hud 
+### Screen 3 - Herb Wall:
 
-•	herb guide icon
+•	Item HUD 
 
-### screen 3: patient window
+•	Herb guide icon
 
-•	results box 
+### Applicable to all screens:
 
-•	potions (mind ver, body ver)
+•	Mouse icon
 
-### applicable to all screens:
+•	Dialogue box
 
-•	dialogue box
+•	Arrow buttons (up ver, down ver, right ver)
 
-•	arrow buttons (up ver, down ver, right ver)
+### Additional screens:
 
-### additional screens:
+•	Main menu buttons (start, load, settings, exit)
 
-•	main menu buttons (start, load, settings, exit)
-
-•	settings buttons (sound xfs (toggle on/off), mouse sensitivity (slider), music (slider))
+•	Settings buttons (sound xfs (toggle on/off), mouse sensitivity (slider), music (slider))
 
 
 ## Audio
 
-•	object (grab, collect, place) 
+•	Object (grab, collect, place) 
 
-•	npc dialogue noises (happy, sad, saying bye, possessed) 
+•	NPC dialogue noises (happy, sad, saying bye, possessed) 
 
-•	ambient music (1 per screen + change during possession)
+•	Ambient music (1 per screen + change during possession)
 
-•	click/select 
+•	Click/select 
