@@ -1,7 +1,7 @@
-## Player
+# Player
 •	Dialogue portraits (neutral, happy, sad)
 
-## NPCs
+# NPCs
 •	Idle
 
 •	Leaving
@@ -10,7 +10,7 @@
 
 •	Dialogue portraits (neutral, happy, sad, unwell, possessed)
 
-## Scene Objects, Backgrounds and Interactables
+# Scene Objects, Backgrounds and Interactables
 
 ### Screen 1 - Patient Window: 
 
@@ -52,7 +52,7 @@
 
 •	Settings background
 
-## UI
+# UI
 
 ### Screen 1 - Patient Window:
 
@@ -81,7 +81,7 @@
 •	Settings buttons (sound xfs (toggle on/off), mouse sensitivity (slider), music (slider))
 
 
-## Audio
+# Audio
 
 •	Object (grab, collect, place) 
 
@@ -90,3 +90,5 @@
 •	Ambient music (1 per screen + change during possession)
 
 •	Click/select 
+
+[Home](https://github.com/Valmihra/Apothekitty/wiki)
