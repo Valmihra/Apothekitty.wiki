@@ -66,3 +66,7 @@ Pinterest URL: https://au.pinterest.com/marsic0003/cre311-apothekitty-mood-board
 Featured below is Apothekitty's palette. The colour palette is composed of desaturated tones inspired by natural environments, creating a warm, inviting atmosphere that complements Apothekitty's cozy feel. The palette also complements the game's horror elements, with darker tones evoking shadows, rust, and decay. There is no restriction on using only these colours, but colours chosen outside of this palette must look cohesive and harmonious. The colours can also be lightened or darkened as needed. 
 
 <img width="424" height="486" alt="Palette" src="https://github.com/user-attachments/assets/81fbe4bb-1393-4523-b337-5e12f28af450" />
+
+***
+
+[Home](https://github.com/Valmihra/Apothekitty/wiki)
