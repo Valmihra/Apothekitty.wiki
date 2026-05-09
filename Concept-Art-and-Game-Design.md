@@ -11,4 +11,6 @@ For iterations and information on Apothekitty's level design, check out the Leve
 
 •	[Level Design](https://github.com/Valmihra/Apothekitty/wiki/Level-Design)
 
+***
+
 [Home](https://github.com/Valmihra/Apothekitty/wiki)
