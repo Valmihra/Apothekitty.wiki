@@ -91,4 +91,6 @@
 
 •	Click/select 
 
+***
+
 [Home](https://github.com/Valmihra/Apothekitty/wiki)
