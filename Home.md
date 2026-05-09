@@ -1,7 +1,7 @@
 Welcome to the Apothekitty wiki!
 
 ***
-## Contents
+# Contents
 * [Game Summary](https://github.com/Valmihra/Apothekitty/wiki/Game-Summary)
 * [Mechanics](https://github.com/Valmihra/Apothekitty/wiki/Mechanics)  
 * [Concept Art and Game Design](https://github.com/Valmihra/Apothekitty/wiki/Concept-Art-and-Game-Design)  
