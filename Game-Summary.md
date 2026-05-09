@@ -1,6 +1,6 @@
 ## Summary
 
-Apothekitty is a single-player 2D drag-and-drop puzzle game centring on the daily routine of a young medical apprentice running their own apothecary. The player is tasked with diagnosing customers, collecting the correct ingredients for each customer’s unique diagnosis, and then providing said customers with specially made potions to alleviate their illnesses.
+Apothekitty is a single-player 2D drag-and-drop puzzle game centring on the daily routine of a young medical apprentice running their own apothecary. The player is tasked with diagnosing customers, collecting the correct ingredients for each customer’s unique diagnosis, and then providing said customers with specially made treatments to alleviate their illnesses.
 
 ***
 ## Game Description
@@ -49,7 +49,7 @@ This game is intended for individuals with the following interests:
 
 Events of Apothekitty transpire in a whimsical folk era, where medieval anthropomorphic villagers and travellers live in peace. Located in a secluded forest area, far from any nearby towns or castles, lies an apothecary for ill travellers and the wounded. Vast greenery and shrubbery surround the small shop.
 
-Inside the apothecary, the player can interact with objects set in three distinct locations behind the apothecary customer counter. First, the patient window, where the player can talk to fellow patients about their troubles. Second, upon looking downward, is the player able to observe materials on their desk? This may include customer ID, patient information, a grimoire, and a diagnostic form, among other items. Thirdly, behind the player is a wall of herbs and ingredients that the player must collect to create potions for their patients. This area has a mix of ingredients, some hanging and some boxed in separate compartments. 
+Inside the apothecary, the player can interact with objects set in three distinct locations behind the apothecary customer counter. First, the patient window, where the player can talk to fellow patients about their troubles. Second, upon looking downward, is the player able to observe materials on their desk? This may include customer ID, patient information, a grimoire, and a diagnostic form, among other items. Thirdly, behind the player is a wall of herbs and ingredients that the player must collect to create treatments for their patients. This area has a mix of ingredients, some hanging and some boxed in separate compartments. 
 
 ### Story
 
@@ -58,4 +58,6 @@ Link to find out about Apothekitty's narrative [here!](https://github.com/Valmih
 ## Core Game Loop
 
 <img width="945" height="643" alt="image" src="https://github.com/user-attachments/assets/49120d16-ac85-4c9a-958a-3c8dd744da50" />
+
+[Home](https://github.com/Valmihra/Apothekitty/wiki)
 
