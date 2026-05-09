@@ -16,4 +16,6 @@ Two personas for our ideal audiences, representing a player and a content creato
 
 Credit: Thalia
 
+***
+
 [Home](https://github.com/Valmihra/Apothekitty/wiki)
