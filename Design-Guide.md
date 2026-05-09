@@ -1,5 +1,5 @@
 # Design Pillars
-Featured below are the three core pillars of Apothekitty. These priciples guide the game's development. It is important to consider these pillars before making each design decision to ensure we acheive the intended player experience, avoiding unnecessary features, and stay aligned with the game's vision.
+Featured below are the three core pillars of Apothekitty. These principles guide the game's development. It is important to consider these pillars before making each design decision to ensure we achieve the intended player experience, avoiding unnecessary features, and staying aligned with the game's vision.
 
 <img width="978" height="549" alt="Design Pillars" src="https://github.com/user-attachments/assets/2a746e4c-038f-42fd-a72a-749d477910d3" />
 
@@ -16,3 +16,4 @@ Two personas for our ideal audiences, representing a player and a content creato
 
 Credit: Thalia
 
+[Home](https://github.com/Valmihra/Apothekitty/wiki)
