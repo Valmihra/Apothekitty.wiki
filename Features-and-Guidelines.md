@@ -12,3 +12,5 @@ The following is a list of all Apothekitty's guides.
 [Tech Guide](https://github.com/Valmihra/Apothekitty/wiki/Tech-Guide)
 
 [Style Guide](https://github.com/Valmihra/Apothekitty/wiki/Style-Guide)
+
+[Home](https://github.com/Valmihra/Apothekitty/wiki)
