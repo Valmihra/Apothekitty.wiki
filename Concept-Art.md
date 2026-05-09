@@ -63,4 +63,6 @@ The results screen, which determines whether the player cured or did not cure th
 <img width="933" height="525" alt="Results2" src="https://github.com/user-attachments/assets/d82a170c-074c-4a0f-bb3a-772d129c636b" />
 <img width="988" height="266" alt="Results3" src="https://github.com/user-attachments/assets/6ee61489-1459-4abe-aab9-c788907244cf" />
 
+***
+
 [Home](https://github.com/Valmihra/Apothekitty/wiki)
