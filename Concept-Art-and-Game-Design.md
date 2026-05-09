@@ -1,11 +1,12 @@
-## Page Summary
-(Summary of the page, its purpose within the wiki)
-***
-## Story
-(Summary of the story) Click [here](https://github.com/Valmihra/Apothekitty/wiki/Story) to see more information on Apothekitty's story.
-***
-## Concept Art
-The concept art page includes ideation for characters, backgrounds, items, and UI. Click [here](https://github.com/Valmihra/Apothekitty/wiki/Concept-Art) to see more information on Apothekitty's concept art.
-***
-## Level Design
-(Summary of level design) Click [here](https://github.com/Valmihra/Apothekitty/wiki/Level-Design) to see more information on Apothekitty's level design.
+# Page Summary
+The following is a list of all Apothekitty's material relating to the game's Art and Design.
+
+For information on Apothekitty's story, check out the Story page.
+For concept art of game content, such as ideation for characters, backgrounds, items, and UI, check out the Concept Art page.
+For iterations and information on Apothekitty's level design, check out the Level Design page.
+
+•	[Story](https://github.com/Valmihra/Apothekitty/wiki/Story) 
+
+•	[Concept Art](https://github.com/Valmihra/Apothekitty/wiki/Concept-Art)
+
+•	[here](https://github.com/Valmihra/Apothekitty/wiki/Level-Design)
