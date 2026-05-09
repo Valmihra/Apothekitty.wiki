@@ -59,5 +59,7 @@ Link to find out about Apothekitty's narrative [here!](https://github.com/Valmih
 
 <img width="945" height="643" alt="image" src="https://github.com/user-attachments/assets/49120d16-ac85-4c9a-958a-3c8dd744da50" />
 
+***
+
 [Home](https://github.com/Valmihra/Apothekitty/wiki)
 
