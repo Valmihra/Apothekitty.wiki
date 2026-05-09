@@ -13,4 +13,6 @@ The following is a list of all Apothekitty's guides.
 
 [Style Guide](https://github.com/Valmihra/Apothekitty/wiki/Style-Guide)
 
+***
+
 [Home](https://github.com/Valmihra/Apothekitty/wiki)
