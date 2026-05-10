@@ -41,4 +41,6 @@ If anyone else hops on to this in the future, we will also use github's issue tr
 
 ***
 ## File Formatting
-(labeling and formatting rules for files)
+* All cs scripts must use PascalCase
+* File names accurately describe what the asset will be used for (eg. MenuManager, DialogueRunner, ResultsCalculator, etc)
+* In the unity project, code should be sorted into folders according to their purpose in the game
