@@ -1,4 +1,4 @@
-## Core Mechanics
+# Core Mechanics
 Gameplay occurs between three main screens - the Client Window, the Desk, and the Herb Wall. These screens correspond to different aspects of treatment. The Client Window is where each day begins and ends. Here, players greet their clients, submit their treatments, and receive their results at the end of each day. The Desk is where the player manages papers on the screen and tries to diagnose the client with a specific ailment. Finally, the Herb Wall is where the player figures out which ingredients to use for their treatments. 
 
 ### The Diagnosis Sheet
@@ -17,7 +17,7 @@ The Herbalist’s Guide has a page for every property in the game; each page des
 > For more information about Selecting Ingredients, click [[here|Selecting-Ingredients]]. 
 
 ***
-## Interactions
+# Interactions
 (that player can make with items, UI, etc.)
 
 Players make progress in the game by interacting with UI elements. This is made possible through a combination of the following:
@@ -30,7 +30,7 @@ Players make progress in the game by interacting with UI elements. This is made 
 > Could easily switch the escape button for a UI element in the scene if preferred!
 
 ***
-## UI/UX
+# UI/UX
 (functions of UI displayed)
 
 ### Patient Forms
@@ -122,3 +122,7 @@ The standard herb images hold a sensor to detect when to activate the herbalist'
 **Menu/Tutorial Popups and Dialogue**
 
 Currently, when these UI elements appear, the player must click on them in order to progress. This prevents accidentally interacting with UI before the player understands what they are supposed to do. We are in the middle of switching our tutorials from popups to dialogue, so there is a combination at present, but later versions will be primarily (if not entirely) dialogue-based, in order to ensure an experience that ties in with the game world more closely.
+
+***
+
+[Home](https://github.com/Valmihra/Apothekitty/wiki)
