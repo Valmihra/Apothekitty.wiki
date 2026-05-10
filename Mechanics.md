@@ -18,8 +18,6 @@ The Herbalist’s Guide has a page for every property in the game; each page des
 
 ***
 # Interactions
-(that player can make with items, UI, etc.)
-
 Players make progress in the game by interacting with UI elements. This is made possible through a combination of the following:
 * Point and Click
 * Drag and Drop
@@ -31,8 +29,6 @@ Players make progress in the game by interacting with UI elements. This is made 
 
 ***
 # UI/UX
-(functions of UI displayed)
-
 ### Patient Forms
 This UI is designed to look like a 'new patient form' that the client has filled out. As a rule, this UI includes dedicated spaces for:
 * The client's name
