@@ -6,7 +6,7 @@ Apothekitty is a single-player 2D drag-and-drop puzzle game centring on the dail
 
 #  Game Description
 
-As a puzzle game, Apothekitty focuses on making the player think about their next move, and the choices they make affect the gameplay's outcome. Right answers result in happy, healthy customers with no complaints! Wrong answers, however, worsen a customer's health. However, do not be fooled into thinking that is the only thing this game has to offer, as underlying horrors lie dormant within the game's narrative. The player must figure out how to heal their customers in time before otherworldly forces take over and terrorise the apothecary!
+As a puzzle game, Apothekitty focuses on making the player think about their next move, and the choices they make affect the gameplay's outcome. Right answers result in happy, healthy customers with no complaints! Wrong answers worsen a customer's health. However, do not be fooled into thinking that is the only thing this game has to offer, as underlying horrors lie dormant within the game's narrative. The player must figure out how to heal their customers in time before otherworldly forces take over and terrorise the apothecary!
 
 Horrors include body disfiguration, worsening of speech capabilities, cannibalism, and possession of characters. These are not initially present within the gameplay but slowly increase as the player continues forward each day. This stirs the player's curiosity and intrigue about what is happening to their customers.
 
