@@ -76,7 +76,7 @@
 
 ### Additional screens:
 
-•	Main menu buttons (start, load, settings, exit)
+•	Main menu buttons (new game, load, settings, exit)
 
 •	Settings buttons (sound xfs (toggle on/off), mouse sensitivity (slider), music (slider))
 
@@ -87,7 +87,7 @@
 
 •	NPC dialogue noises (happy, sad, saying bye, possessed) 
 
-•	Ambient music (1 per screen + change during possession)
+•	Ambient music (main menu + 1 per screen + change during possession)
 
 •	Click/select 
 
