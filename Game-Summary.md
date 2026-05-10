@@ -1,6 +1,6 @@
 # Summary
 
-Apothekitty is a single-player 2D drag-and-drop puzzle game centring on the daily routine of a young medical apprentice running their own apothecary. The player is tasked with diagnosing customers, collecting the correct ingredients for each diagnosis, and providing specially made treatments to alleviate their illnesses.
+Apothekitty is a single-player 2D drag-and-drop puzzle game centring on the daily routine of a young medical practitioner running their own apothecary. The player is tasked with diagnosing customers, collecting the correct ingredients for each diagnosis, and providing specially made treatments to alleviate their illnesses.
 
 ***
 
