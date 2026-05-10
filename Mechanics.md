@@ -107,5 +107,13 @@ For better quality, the inventory should also include the following:
 * A button that allows players to remove an ingredient from their inventory
 * A button that automatically navigates to the client window and submits their selection to the client -- separate from the others, or calls a popup to double check with the player first!!
 
-### Submission Bell
-Once the player is happy with their chosen ingredients, they may submit their configuration by clicking on the bell. Upon submission, their choices are compared to the requirements for treating the actual ailment suffered by the client, and saved. If they have served all customers for the day, the player is sent into the end of day summary section, where they can see their results.
+### Submission Button
+Once the player is happy with their chosen ingredients, they may submit their configuration by clicking on the submission button. Upon submission, their choices are compared to the requirements for treating the actual ailment suffered by the client, and saved. If they have served all customers for the day, the player is sent into the end of day summary section, where they can see their results.
+
+### Miscellaneous UI Interactions
+**Herb Drawers and Navigation Arrows**
+These UI elements update visually when clicked on. An open herb drawer gives access to the child objects (herb and herb cutting), and navigation arrows are used to update either the current screen (client window, desk, herb wall) or the content on a page to simulate a page turn.
+**Herbs and Herb Cuttings**
+The standard herb images hold a sensor to detect when to activate the herbalist's note, and also have an altered draggable script attached to them. This version of the script enables and moves the child object rather than the gameobject the component is attached to, giving the impression that the player is taking a cutting from the herb and dragging that around instead.
+**Menu/Tutorial Popups and Dialogue**
+Currently, when these UI elements appear, the player must click on them in order to progress. This prevents accidentally interacting with UI before the player understands what they are supposed to do. We are in the middle of switching our tutorials from popups to dialogue, so there is a combination at present, but later versions will be primarily (if not entirely) dialogue-based, in order to ensure an experience that ties in with the game world more closely.
