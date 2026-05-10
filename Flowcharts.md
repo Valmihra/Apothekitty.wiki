@@ -1,4 +1,4 @@
-(insert flowchart(s) of game flow here when dones)
+<img width="661" height="771" alt="image" src="https://github.com/user-attachments/assets/41c14dbd-6bc0-4053-becc-550a930ad310" />
 
 ***
 
