@@ -1,4 +1,4 @@
-## Game Scene Breakdown - The Herb Wall
+# Game Scene Breakdown - The Herb Wall
 ### Basic Information
 Camera Mode/Perspective &nbsp;&nbsp;&nbsp;&nbsp; FIRST PERSON, 2D  
 Primary Style of Play &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; POINT AND CLICK, DRAG AND DROP
@@ -10,7 +10,7 @@ Since gameplay hinges on being able to interact with the drawers in the scene, a
 
 ***
 
-## Mechanic Explanation
+# Mechanic Explanation
 In this section, the player's goal is to identify the correct ingredients to use in order to treat their client. They will have access to the Herbalist’s Guide and the information in the Diagnosis Sheet, and can take cuttings of any herb in the scene – but should choose wisely, as their inventory only has room for 5 ingredients (the maximum number of ingredients possible in a single treatment), and anything present in it at time of submission will be included in the treatment.
 
 Players should use the recipe from the Diagnosis Sheet and the riddle in the Herbalist's Guide to direct their search.
@@ -43,3 +43,7 @@ FLOWER 2
 FLOWER 3
 - Fuzzy stem ✅
 - Effect nullified if the target is spirit ✅ -- (target is mind)
+
+***
+
+[Home](https://github.com/Valmihra/Apothekitty/wiki)
