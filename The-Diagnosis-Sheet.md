@@ -1,4 +1,4 @@
-## Game Scene Breakdown
+# Game Scene Breakdown
 ### Basic Information
 Camera Mode/Perspective &nbsp;&nbsp;&nbsp;&nbsp; FIRST PERSON, 2D  
 Primary Style of Play &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; NAVIGATING UI INTERFACES
@@ -8,7 +8,7 @@ Visually, the screen in this section is like Papers, Please. UI elements are des
 
 ***
 
-## Mechanic Explanation
+# Mechanic Explanation
 In this section, the player’s goal is to fill in a diagnosis sheet for their client(s). To do this, they must read the client’s letter and flip through the Grimoire to find a description that matches the client’s symptoms. Once they’ve found a match, they can select that entry by clicking on it, which then brings out the diagnosis sheet to fill in.
 
 The Diagnosis Sheet automatically fills out with the basic client information and ailment selected by the player. Below this section is the treatment plan, which is what must be filled in. Here, the player comes up with a “recipe” for a treatment that would logically help with the client’s ailment. Hints in the ailment’s grimoire entry will give players everything they need to fill it in. 
@@ -21,7 +21,7 @@ There are only three primary ingredient effects to choose from, and three target
 
 Once filled in, the proposed effect of the recipe will be written out at the bottom of the sheet, and the player will be allowed to move into phase two.
 
-## Ingredient Effects in More Detail
+# Ingredient Effects in More Detail
 There are only three primary ingredient effects:
 - Fortify &emsp;&emsp;&nbsp; (builds resilience, strengthens immunity)
 - Heal &emsp;&emsp;&emsp; (fixes something harmed, regeneration)
@@ -49,3 +49,7 @@ These would be necessary in certain situations, such as with dangerous possessio
 - Ease Mind &nbsp;&nbsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; (mandatory dropdowns only)
 - Enhanced Heal Mind &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; (mandatory dropdowns + enhance)
 - Weaken Spirit, Heal Body &nbsp;&emsp;&emsp;&emsp;&emsp;(mandatory dropdowns, invert, secondary dropdowns)
+
+***
+
+[Home](https://github.com/Valmihra/Apothekitty/wiki)
