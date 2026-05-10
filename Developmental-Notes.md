@@ -6,7 +6,6 @@ The following is a list of all Apothekitty's developmental notes and additional 
 * For testing data and further information, check out  [Testing](https://github.com/Valmihra/Apothekitty/wiki/Testing).
 * For information regarding the development team, 'Yarn Ball Studios', check out [Post Mortems](https://github.com/Valmihra/Apothekitty/wiki/Post-Mortems).
 
-### Important Additional Notes
-(quick notes to mention here hehe, discuss w group)
+***
 
 [Home](https://github.com/Valmihra/Apothekitty/wiki)
