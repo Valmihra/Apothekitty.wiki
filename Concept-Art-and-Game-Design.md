@@ -9,7 +9,6 @@ For iterations and information on Apothekitty's level design, check out the Leve
 
 •	[Concept Art](https://github.com/Valmihra/Apothekitty/wiki/Concept-Art)
 
-•	[Level Design](https://github.com/Valmihra/Apothekitty/wiki/Level-Design)
 
 ***
 
