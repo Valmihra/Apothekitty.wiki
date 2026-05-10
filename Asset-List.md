@@ -18,7 +18,7 @@
 
 •	Desk
 
-•	Potion collection basket 
+•	Treatment collection basket 
 
 •	Waiting area/outside background
 
@@ -58,7 +58,7 @@
 
 •	Results box 
 
-•	Potions (mind ver, body ver, spirit ver)
+•	Treatments (mind ver, body ver, spirit ver)
 
 ### Screen 3 - Herb Wall:
 
