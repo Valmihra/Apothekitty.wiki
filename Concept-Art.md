@@ -26,7 +26,7 @@
 In the beginning, we planned to split Apothekitty's core game loop into three phases: diagnosis, foraging, and curing. These phases would take place in separate scenes, both inside and outside the apothecary. This idea was changed mid-semester so that all gameplay takes place inside the apothecary. Phases are now "views" that the player can switch between (using on-screen arrows) in a single scene.
  
 ### Phase 1 - Diagnosis (Old)
-Phase 1, the diagnosis stage. In reference to the client's letter, players flip through the Grimoire to identify their ailment. After selecting the illness, they must choose two areas to treat (mind, body, spirit).
+Phase 1, the diagnosis stage. In reference to the client's letter, players flip through the Grimoire to identify their ailment. After selecting the illness, they must choose one or two areas to treat (mind, body, spirit).
 
 <img width="860" height="645" alt="Diagnosis1" src="https://github.com/user-attachments/assets/844ec1c0-ef26-4e07-ad9e-02e78c4bdd88" />
 <img width="860" height="645" alt="Diagnosis2" src="https://github.com/user-attachments/assets/126ad090-a31a-48f7-8877-5e00885c5475" />
@@ -39,8 +39,8 @@ Before changing the game's format, the second phase took place in a forest. Play
 <img width="860" height="645" alt="Foraging3" src="https://github.com/user-attachments/assets/5138a5a0-5ccd-46c6-8e62-d15ea7aa037d" />
 <img width="860" height="645" alt="Foraging4" src="https://github.com/user-attachments/assets/d665c135-714b-4356-b5a0-7963336e4cc6" />
 
-### View 1 - Shop Window (Current)
-The first view is the shop window. Clients will greet the player, exchange a brief dialogue, and hand in their patient form. This view features character portraits that players can use as visual references to identify ailments.
+### View 1 - Client Window (Current)
+The first view is the apothecary's window. Clients will greet the player, exchange a brief dialogue, and hand in their patient form. This view features character portraits that players can use as visual references to identify ailments.
 
 <img width="933" height="525" alt="Window" src="https://github.com/user-attachments/assets/634466c0-fc4b-4046-be1f-a9874c1a783f" />
 
