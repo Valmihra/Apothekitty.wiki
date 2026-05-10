@@ -6,3 +6,7 @@
 ***
 ## Showcase
 (what went good, what went bad, what could have been done differently)
+
+***
+
+[Home](https://github.com/Valmihra/Apothekitty/wiki)
