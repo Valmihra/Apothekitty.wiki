@@ -7,13 +7,12 @@
 * ## [Concept Art and Game Design](https://github.com/Valmihra/Apothekitty/wiki/Concept-Art-and-Game-Design)  
 - [Story](https://github.com/Valmihra/Apothekitty/wiki/Story)  
 - [Concept Art](https://github.com/Valmihra/Apothekitty/wiki/Concept-Art)
-- [Level Design](https://github.com/Valmihra/Apothekitty/wiki/Level-Design)
 
 * ## [Features and Guidelines](https://github.com/Valmihra/Apothekitty/wiki/Features-and-Guidelines)  
 - [Art Guide](https://github.com/Valmihra/Apothekitty/wiki/Art-Guide)
 - [Design Guide](https://github.com/Valmihra/Apothekitty/wiki/Design-Guide)
 - [Tech Guide](https://github.com/Valmihra/Apothekitty/wiki/Tech-Guide)
-- [Style Guide](https://github.com/Valmihra/Apothekitty/wiki/Style-Guide)
+
 * ## [Developmental Notes](https://github.com/Valmihra/Apothekitty/wiki/Developmental-Notes)
 - [Flowcharts](https://github.com/Valmihra/Apothekitty/wiki/Flowcharts)
 - [Asset List](https://github.com/Valmihra/Apothekitty/wiki/Asset-List) 
