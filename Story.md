@@ -1,5 +1,7 @@
 # Characters
 
+## NPCs
+
 ### Arabella Bunny
 A single mother living in poverty. Desperate for food, she ate one of her children who had passed away from illness. She is now fighting a hunger for flesh and fears what she will do to her other children.
 
