@@ -19,7 +19,9 @@ Herbs are stored in drawers that the player can click on to open up and inspect.
 
 Once the player is happy with their ingredients, they submit the items in their inventory to the client. This finalises the treatment and sends the player into the summary/end of day screen.
 
-## Riddle Example
+***
+
+# Riddle Example
 In this example, the player is trying to identify the correct herb to use to achieve the most potent fortification effect.
  
 ### Information from the Diagnosis Sheet:
