@@ -116,6 +116,7 @@ The standard herb images hold a sensor to detect when to activate the herbalist'
 Currently, when these UI elements appear, the player must click on them in order to progress. This prevents accidentally interacting with UI before the player understands what they are supposed to do. We are in the middle of switching our tutorials from popups to dialogue, so there is a combination at present, but later versions will be primarily (if not entirely) dialogue-based, in order to ensure an experience that ties in with the game world more closely.
 
 **Grimoire Stamp**
+
 Alongside the Grimoire is a small red stamp. This stamp is used to mark and confirm an ailment in the Grimoire. It is not a drag and drop, but rather the player is to click once on the stamp to grab hold of it, and then once the stamp is hovering over the desired ailment, clicking the page stamps down the stamp and confirms the ailment. 
 
 ***
