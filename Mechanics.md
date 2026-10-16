@@ -51,7 +51,6 @@ Each ailment has its own separate "page" in the Grimoire, which contains dedicat
 In terms of navigation/interaction, it should also include:
 * An area in the bottom corner that allows players to move to the next page
 * An area on the page that lets the player "select" the entry as the relevant ailment
-* (possibly?) Tabs on the side of the book for quick navigation
 
 The player compares the client's description with the information in these entries, and selects the one they believe best matches what their client is experiencing. These two UI elements are therefore present on the screen at the same time, and are crucial in determining how to fill out the Diagnosis Sheet.
 
