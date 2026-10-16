@@ -1,4 +1,6 @@
-Welcome to the Apothekitty wiki!
+
+<img width="600" height="80" alt="blinkiesCafe-yX" src="https://github.com/user-attachments/assets/8a2d1aa7-5702-4bed-ad20-a28258924058" />
+
 
 ***
 # Contents
