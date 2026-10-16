@@ -87,7 +87,7 @@ Each slip is a draggable object, which enlarges itself upon being taken out of t
 
 ### Botanical Codex
 This UI looks like a small scrap of paper that contains the information about individual plants when interacted with.
-When opening a drawer on the Herb Wall and hovering over the plant inside, it updates with the information related to that specific plant, including brief flavour text describing the plant, followed by information that can tell the player about its potential efficacy in certain treatment types.
+When opening a drawer on the Herb Wall and hovering over the plant inside, it updates with the information related to that specific herb, including brief flavour text describing the plant, followed by information that can tell the player about its potential efficacy in certain treatment types.
 
 This information should enhance this section's riddle, some examples are: 
 * Whether the herb is safe to be consumed in combination with other specific herbs
