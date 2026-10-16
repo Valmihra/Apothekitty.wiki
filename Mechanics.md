@@ -13,7 +13,7 @@ The Diagnosis Sheet automatically contains the basic client information and ailm
 
 Once the player has filled out the Diagnosis Sheet, they must figure out which herbs to prescribe to their client. Following submission, they gain access to the Herb Wall, a separate screen with drawers containing different herbs. Referring to the Diagnosis sheet's recipe, they will use the Herbalist’s Guide to identify plants with the required property (target or effect), and the Herbalist's Notes to discern whether individual plants are a valid match for the client's specific needs. This section of the game is a visual puzzle that relies on the player's understanding of the Herbalist's Guide.
 
-The Herbalist’s Guide has a page for every property in the game; each page describes a physical trait shared by all plants that can be used for that specific purpose. Herbs are stored in drawers that can be opened and closed with a click. Likewise, the Herbalist’s Guide can be opened and closed by clicking on its icon on the screen. When the drawers are open, hovering the mouse over a herb will bring up its associated Herbalist’s Note. These entries give more detailed information about the selected herb. Players must use these descriptions to locate the herbs that make sense for the treatment, dragging and dropping them into their inventory. When they are satisfied with their combination, they can return to the client window and submit it to their client. Submitting their combination ends their time with that client, and once all clients for that day have been served, they proceed to the results screen.
+The Herb Compendium has a unique slip for every property in the game; each slip describes a physical trait shared by all plants that can be used for that specific purpose. Herbs are stored in drawers that can be opened and closed with a click. Likewise, the Herb Compendium can be opened and closed by clicking on its icon on the screen. When the drawers are open, hovering the mouse over a herb will bring up its associated Botanical Codex page. These entries give more detailed information about the selected herb. Players must use these descriptions to locate the herbs that make sense for the treatment, dragging and dropping them into their inventory. When they are satisfied with their combination, they can return to the client window and submit it to their client. Submitting their combination ends their time with that client, and once all clients for that day have been served, they proceed to the results screen.
 
 > For more information about Selecting Ingredients, click [[here|Selecting-Ingredients]]. <img width="20" height="20" alt="86be4139" src="https://github.com/user-attachments/assets/270b8f14-577e-4df5-a753-63c865810082" />
 
@@ -90,8 +90,6 @@ This UI looks like a small scrap of paper that contains the information about in
 When opening a drawer on the Herb Wall and hovering over the plant inside, it updates with the information related to that specific herb, including brief flavour text describing the plant, followed by information that can tell the player about its potential efficacy in certain treatment types.
 
 This information should enhance this section's riddle, some examples are: 
-* Whether the herb is safe to be consumed in combination with other specific herbs
-* Whether the herb alters/negates the effect of another property
 * Whether the herb affects creatures with a certain diet
 * Whether the herb is safe to be consumed depending on the size of the creature
 
