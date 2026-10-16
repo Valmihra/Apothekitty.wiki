@@ -27,28 +27,16 @@ There are only three primary ingredient effects:
 - Heal &emsp;&emsp;&emsp; (fixes something harmed, regeneration)
 - Ease &emsp;&emsp;&emsp; (calms mind, dulls/soothes pain)
 
-There are three targets:
+There are two targets:
 - Mind &emsp;&emsp;&emsp; (mental ailment)
 - Body &emsp;&emsp;&emsp; (physical ailment)
-- Spirit &emsp;&emsp;&emsp; (possession event)
 
 Secondary ingredients and effects use these same ingredients in their dropdowns.
 
-Selecting “Enhancer” just boosts the treatment’s strength.  
-Selecting “Invertor” changes the primary effect to its inverted state
-
-The inverted ingredient effects are as follows:
-- Fortify &emsp;&emsp;&nbsp; > &emsp;&emsp;&emsp; Weaken
-- Heal &emsp;&emsp;&emsp; > &emsp;&emsp;&emsp; Damage
-- Ease &emsp;&emsp;&emsp; > &emsp;&emsp;&emsp; Frenzy
-
-These would be necessary in certain situations, such as with dangerous possessions or clients.
-
 ### Example Recipes
-- Fortify Body &nbsp;&nbsp;&nbsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; (mandatory dropdowns only)
-- Ease Mind &nbsp;&nbsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; (mandatory dropdowns only)
-- Enhanced Heal Mind &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; (mandatory dropdowns + enhance)
-- Weaken Spirit, Heal Body &nbsp;&emsp;&emsp;&emsp;&emsp;(mandatory dropdowns, invert, secondary dropdowns)
+- Fortify Body &nbsp;&nbsp;&nbsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; 
+- Ease Mind &nbsp;&nbsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; 
+- Enhanced Heal Mind &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; 
 
 ***
 
