@@ -6,7 +6,8 @@ In this section, the player’s goal is to fill in a Diagnosis Sheet for their c
 
 The Diagnosis Sheet automatically contains the basic client information and ailment selected by the player. Players need to fill in the section below this, which details the plan for treatment. The player comes up with a “recipe” for a treatment that would logically help with the client’s ailment. Hints in the ailment’s associated Grimoire entry will give players everything they need to fill it in. 
 
-> For more information about the Diagnosis Sheet, click [[here|The-Diagnosis-Sheet]]. 
+> For more information about the Diagnosis Sheet, click [[here|The-Diagnosis-Sheet]]. <img width="20" height="20" alt="37ffb81e" src="https://github.com/user-attachments/assets/04095f58-49b1-4506-8d92-9bcc5f534301" />
+
 
 ### Selecting Ingredients
 
@@ -14,7 +15,8 @@ Once the player has filled out the Diagnosis Sheet, they must figure out which h
 
 The Herbalist’s Guide has a page for every property in the game; each page describes a physical trait shared by all plants that can be used for that specific purpose. Herbs are stored in drawers that can be opened and closed with a click. Likewise, the Herbalist’s Guide can be opened and closed by clicking on its icon on the screen. When the drawers are open, hovering the mouse over a herb will bring up its associated Herbalist’s Note. These entries give more detailed information about the selected herb. Players must use these descriptions to locate the herbs that make sense for the treatment, dragging and dropping them into their inventory. When they are satisfied with their combination, they can return to the client window and submit it to their client. Submitting their combination ends their time with that client, and once all clients for that day have been served, they proceed to the results screen.
 
-> For more information about Selecting Ingredients, click [[here|Selecting-Ingredients]]. 
+> For more information about Selecting Ingredients, click [[here|Selecting-Ingredients]]. <img width="20" height="20" alt="86be4139" src="https://github.com/user-attachments/assets/270b8f14-577e-4df5-a753-63c865810082" />
+
 
 ***
 # Interactions
@@ -29,13 +31,13 @@ Players make progress in the game by interacting with UI elements. This is made 
 
 ***
 # UI/UX
-### Patient Forms
-This UI is designed to look like a 'new patient form' that the client has filled out. As a rule, this UI includes dedicated spaces for:
+### Client Forms
+This UI is designed to look like a 'new client form' that the client has filled out. As a rule, this UI includes dedicated spaces for:
 * The client's name
 * Their species
 * A character portrait
 * Any relevant allergies/requirements they may have
-* A paragraph detailing what's wrong with them from the client's perspective  
+* A paragraph detailing their symptoms and from the client's perspective  
 
 This letter is static, and primarily exists to feed the player information about the client that may be relevant to the Diagnosis Sheet, along with some potentially misleading information for them to sift through.
 
@@ -78,15 +80,12 @@ As well as several optional elements, depending on difficulty:
 
 This is how players lock in their "answer" for the first phase of each day. It is the most complex UI in the game, but even so, it is only realistically made up of 6 elements, and it is impossible for them all to be in effect at once. Both types of dropdown only contain three possible choices each, and the enhancer and invertor cannot be used simultaneously. This prevents the process from being too intimidating, and feeds nicely into the second phase of the day, which uses the completed version of this UI as a static reference sheet while foraging.
 
-### Herbalist's Guide
-Similar to the Grimoire, the Herbalist's Guide is set up to look like a book. In conjunction with the finished Diagnosis Sheet from phase one, the Herbalist's Guide functions as a riddle that helps the player figure out which specific plants to use in their treatment.
+### Herb Compendium
+The Herb Compendium is a collection of individual slips of paper inside a shelving cabinet to the left of the Herb Wall screen. In conjunction with the finished Diagnosis Sheet from phase one, the Herb Compendium functions as a riddle that helps the player figure out which specific plants to use in their treatment.
 
-It is primarily static, with a page dedicated to each property in the game. These properties are the same as the ones in the Diagnosis Sheet; ingredients that create an effect, ones that determine where to focus that effect, ones that enhance a treatment, and ones that invert an effect. It describes universal features shared by all plants in each category, which allows the player to seek out plants with those features and compare them to find the ideal ingredient.
+Each slip is a draggable object, which enlarges itself upon being taken out of the shelving cabinet. Each slip is dedicated to its own game property. These properties are the same as the ones in the Diagnosis Sheet; ingredients that create an effect, ones that determine where to focus that effect, ones that enhance a treatment, and ones that invert an effect. It describes universal features shared by all plants in each category, which allows the player to seek out plants with those features and compare them to find the ideal ingredient.
 
-> [!NOTE]
-> Currently, this UI is set up as a smaller sized book with entries for each category on separate pages, but its actual location onscreen is not yet certain.
-
-### Herbalist's Note
+### Botanical Codex
 This UI looks like a small scrap of paper that contains the information about individual plants when interacted with.
 When opening a drawer on the Herb Wall and hovering over the plant inside, it updates with the information related to that specific plant, including brief flavour text describing the plant, followed by information that can tell the player about its potential efficacy in certain treatment types.
 
