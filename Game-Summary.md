@@ -23,7 +23,7 @@ Below is a list of what is expected within gameplay:
 •	Medieval inspiration
 •	Mouse controlled
 
-•	Horror aspects
+•	Creepy elements
 •	Cute/Scary blend
 •	Narrative and interactive dialogue
 
@@ -47,10 +47,9 @@ This game is intended for individuals with the following interests:
 
 ### Setting
 
-The events of Apothekitty transpire in a whimsical folk era, where medieval anthropomorphic villagers and travellers live in peace. Located in a secluded forest area, far from any nearby towns or castles, lies an apothecary for ill travellers and the wounded. Vast greenery and shrubbery surround the small shop.
+The events of Apothekitty transpire in a whimsical folk era, where anthropomorphic villagers and travellers dressed in medieval attire live in peace. Located in a secluded forest area within the kingdom of Faunbridge, far from any nearby towns or castles, lies an apothecary for ill travellers and the wounded. Vast greenery and shrubbery surround the small shop.
 
-Inside the apothecary, the player can interact with objects set in three distinct locations. The first location is the Client Window, where the player can talk to the patients about their troubles. Second, when looking downward, the player can observe the materials on the Desk. This may include the customer's ID, patient information, a Grimoire, and a diagnostic form, among other items. Thirdly, behind the player is a Herb Wall with ingredients the player must collect to create treatments for their patients, some hanging and others boxed in separate compartments.
-
+Inside the apothecary, the player can interact with objects set in three distinct locations. The first location is the Client Window, where the player can talk to the patients about their troubles. Second, when looking downward, the player can observe the materials on the Desk. This includes a patient form filled out by the client - highlighting their size, diet, and symptoms the client is experiencing. Additional objects on the desk include a grimoire for assessing ailments, and a stamp to confirm the ailment of the client. Thirdly, behind the player is a Herb Wall with ingredients the player must collect to create treatments for their patients. On the left side of the herb wall, the player can interact with a sliding cabinet with slips describing hints for uncovering which herbs will treat the client's ailment. On the right side of the herb wall is the shelving drawers holding the herbs. 
 ### Story
 
 Link to find out about Apothekitty's narrative [here!](https://github.com/Valmihra/Apothekitty/wiki/Story)
@@ -68,7 +67,9 @@ Upon selecting “New Game”, the player is immediately transported to the apot
 
 Players come across the characters at the apothecary’s window. They will greet the PC, exchange a brief dialogue related to their ailment, and hand in their patient form. All NPCs have fully illustrated portraits that the player can use as visual references to identify ailments. They are also randomised through a script, so that the first five-minute experience is relatively unique to each player. 
 
-The game encourages players to continue past the first five minutes through engaging puzzles, narrative intrigue, aesthetics, and replayability. First, the puzzles are designed so players have to factor in small details and think critically, making diagnosing the correct ailment and creating a suitable potion feel satisfying. The narrative will captivate players by blending a cosy, day-to-day apothecary routine with underlying horrors, encouraging them to uncover the unsettling truths behind this seemingly comforting world. The team also aims to create characters that players can emotionally connect with and empathise with, making successes feel rewarding and failures feel consequential. Furthermore, the warm atmosphere and whimsical, soft art style intend to charm players, encouraging continued engagement and investment in the world and its characters. Finally, replayability is supported through randomised clients, different potion combinations, and multiple endings, making the experience feel fresh each time and giving players a reason to revisit the game. By the end of the first five-minute experience, players should be acquainted with the game’s core loop and ready to diagnose and treat more clients.
+The game encourages players to continue past the first five minutes through engaging puzzles, narrative intrigue, aesthetics, and replayability. First, the puzzles are designed so players have to factor in small details and think critically, making diagnosing the correct ailment and creating a suitable potion feel satisfying. The narrative will captivate players by blending a cosy, day-to-day apothecary routine with underlying horrors, encouraging them to uncover the unsettling truths behind this seemingly comforting world. The team also aims to create characters that players can emotionally connect with and empathise with, making successes feel rewarding and failures feel consequential. Furthermore, the warm atmosphere and whimsical, soft art style intend to charm players, encouraging continued engagement and investment in the world and its characters. Finally, replayability is supported through randomised clients, different potion combinations, and multiple endings, making the experience feel fresh each time and giving players a reason to revisit the game. By the end of the first five-minute experience, players should be acquainted with the game’s core loop and ready to diagnose and treat more clients. 
+<img width="20" height="20" alt="064742e8" src="https://github.com/user-attachments/assets/f6ece088-012f-42c9-908a-7b5d673d70dc" />
+
 
 ***
 
