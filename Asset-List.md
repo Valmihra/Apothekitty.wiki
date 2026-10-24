@@ -1,96 +1,84 @@
-# Player
-•	Dialogue portraits (neutral, happy, sad)
+### Menu
+•	Background
 
-# NPCs
-•	Idle
+•	Buttons
 
-•	Leaving
-
-•	Possessed
-
-•	Dialogue portraits (neutral, happy, sad, unwell, possessed)
-
-# Scene Objects, Backgrounds and Interactables
-
-### Screen 1 - Patient Window: 
+### Client Window
+•	x2 Character Portraits _per character_ 
 
 •	Curtain (open ver, closed ver)
 
 •	Desk
 
-•	Treatment collection basket 
+•	Background
 
-•	Waiting area/outside background
+•	Set Dressing (Papers, Equipment, Ingredients, etc.)
 
-### Screen 2 - Desk: 
+### Screen 2 - Desk
 
-•	Front desk 
+•	Desk 
 
 •	Grimoire
 
-•	NPC patient ID
+•	Loose Paper
 
-•	Diagnosis sheet
+•	Patient Form (diet icons, size icons)
 
-### Screen 3 - Herb Wall: 
+•	Diagnosis Sheet 
+
+•	Bin
+
+### Screen 3 - Herb Wall 
 
 •	Cabinets (open ver, closed ver) 
 
 •	Background wall
 
-•	Foreground hanging objects/plants/lights 
+•	Herb Compendium (slips x5)
 
-•	Herb guide
+•	Herbs (x12)
 
-•	Herbs 
+•	Botanical Codex Slips (x12)
 
-### Additional screens:
+### Results
 
-•	Loading screen background
+•	Background
 
-•	Main menu background
-
-•	Settings background
+•	Character Result Images _1 per character_
 
 # UI
 
-### Screen 1 - Patient Window:
-
-•	Results box 
-
-•	Treatments (mind ver, body ver, spirit ver)
-
-### Screen 3 - Herb Wall:
+### Screen 3 - Herb Wall
 
 •	Item HUD 
 
 •	Herb guide icon
 
-### Applicable to all screens:
+•	Inventory
 
-•	Mouse icon
+•	Submit Button
 
-•	Dialogue box
+•	Bin
 
-•	Arrow buttons (up ver, down ver, right ver)
+### Applicable to all screens
 
-### Additional screens:
+•	Mouse Icon (grab, idle)
 
-•	Main menu buttons (new game, load, settings, exit)
+•	Dialogue Box 
 
-•	Settings buttons (sound xfs (toggle on/off), mouse sensitivity (slider), music (slider))
+•	Arrow Buttons (up ver, down ver, right ver)
 
+•	Wax Seal Pause Button
+
+•	Quest Log
 
 # Audio
 
-•	Object (grab, collect, place) 
+•	Object (grab, page turn, write)
 
-•	NPC dialogue noises (happy, sad, saying bye, possessed) 
-
-•	Ambient music (main menu + 1 per screen + change during possession)
+•	Ambient music
 
 •	Click/select 
-
 ***
 
 [Home](https://github.com/Valmihra/Apothekitty/wiki)
