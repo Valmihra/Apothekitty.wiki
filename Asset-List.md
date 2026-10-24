@@ -3,6 +3,8 @@
 
 •	Buttons
 
+•	Title
+
 ### Client Window
 •	x2 Character Portraits _per character_ 
 
