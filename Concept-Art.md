@@ -28,6 +28,7 @@
 # Background Concepts
 <img width="511" height="768" alt="image" src="https://github.com/user-attachments/assets/b4939bec-b4cf-4cc2-84e2-dbe1479d46e3" /> 
 <img width="1280" height="871" alt="image" src="https://github.com/user-attachments/assets/7fb4a688-639b-4702-af57-334ab5a30d14" />
+<img width="944" height="708" alt="IMG_5969" src="https://github.com/user-attachments/assets/2ab6ff27-0fa3-436d-8019-4208ed237481" />
 
 ***
 # Item/Ingredient Concepts
@@ -63,7 +64,6 @@ The first view is the apothecary's window. Clients will greet the player, exchan
 The second view is the desk. Here, players will find the patient form, which provides client details, a text description of their problem, and a field for entering a treatment plan. The Grimoire is now a small journal, which makes it draggable, adding some tactility for players.
 
 <img width="933" height="525" alt="Desk" src="https://github.com/user-attachments/assets/918a7eeb-8ad5-43ed-8469-7d642bfb14ca" />
-<img width="944" height="708" alt="IMG_5969" src="https://github.com/user-attachments/assets/2ab6ff27-0fa3-436d-8019-4208ed237481" />
 
 ### View 3 - Herb Wall (Current)
 The third view is the herb wall. Like the previous foraging phase, players drag 5 of 12 ingredients into their inventory to create a treatment. The drawers open to reveal the herbs inside. 
