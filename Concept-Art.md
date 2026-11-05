@@ -4,16 +4,30 @@
 <img width="1004" height="753" alt="IMG_5911" src="https://github.com/user-attachments/assets/fcdc28d3-0006-4819-964e-c65217347f8a" />
 <img width="1004" height="753" alt="IMG_5912" src="https://github.com/user-attachments/assets/df4b7566-234a-47ae-880f-770d58de8563" />
 <img width="1004" height="753" alt="IMG_5918" src="https://github.com/user-attachments/assets/1c249043-43bc-4d01-b0f9-c2cb0773d1a4" />
+<img width="1280" height="778" alt="image" src="https://github.com/user-attachments/assets/d02eecac-b4fa-4fc0-8979-d519fca5766a" />
+
 
 ### NPCs
 <img width="928" height="609" alt="NPC1" src="https://github.com/user-attachments/assets/1fda1118-9530-4b7e-ba85-0382cd4bc04b" />
 <img width="922" height="460" alt="Barry Portraits" src="https://github.com/user-attachments/assets/b44a2f10-e066-4d28-b593-dc839850afa5" />
 <img width="922" height="460" alt="Arabella Portraits" src="https://github.com/user-attachments/assets/a9534217-733a-4d12-9a65-b28df112b531" />
 <img width="922" height="460" alt="Lawrence Portraits" src="https://github.com/user-attachments/assets/90f62e0e-5c90-4652-9a95-551908c38769" />
+<img width="577" height="768" alt="image" src="https://github.com/user-attachments/assets/7ef18e2b-a485-4aca-bc36-e48e2409c6e9" /> 
+<img width="577" height="768" alt="image" src="https://github.com/user-attachments/assets/b27d6c9d-c226-4c68-bd31-8388bd799397" />
+<img width="577" height="768" alt="image" src="https://github.com/user-attachments/assets/24bf7170-ec13-43e8-bec3-04e78be1d3cc" />
+<img width="577" height="768" alt="image" src="https://github.com/user-attachments/assets/228cbf95-1769-4a54-bd49-b95c48d30958" />
+<img width="577" height="768" alt="image" src="https://github.com/user-attachments/assets/d64cf6e9-ed9e-47d8-843b-c0e7d0bac6fd" />
+<img width="577" height="768" alt="image" src="https://github.com/user-attachments/assets/2bf7a782-1faf-4f26-aec6-3d552e0592b3" />
+<img width="768" height="1024" alt="image" src="https://github.com/user-attachments/assets/c7d487a5-ea66-4438-a95a-bf5d65e78b4c" />
+<img width="768" height="1024" alt="image" src="https://github.com/user-attachments/assets/fd0c6a3a-e560-47b0-955d-8b2e9e291cb3" />
+<img width="577" height="768" alt="image" src="https://github.com/user-attachments/assets/138f14f6-f189-4be8-897a-878008ec54b4" />
+
+
 
 ***
 # Background Concepts
-(insert here, menu screen backgrounds included)
+<img width="511" height="768" alt="image" src="https://github.com/user-attachments/assets/b4939bec-b4cf-4cc2-84e2-dbe1479d46e3" /> 
+<img width="1280" height="871" alt="image" src="https://github.com/user-attachments/assets/7fb4a688-639b-4702-af57-334ab5a30d14" />
 
 ***
 # Item/Ingredient Concepts
@@ -43,6 +57,7 @@ Before changing the game's format, the second phase took place in a forest. Play
 The first view is the apothecary's window. Clients will greet the player, exchange a brief dialogue, and hand in their patient form. This view features character portraits that players can use as visual references to identify ailments.
 
 <img width="933" height="525" alt="Window" src="https://github.com/user-attachments/assets/634466c0-fc4b-4046-be1f-a9874c1a783f" />
+<img width="1280" height="757" alt="image" src="https://github.com/user-attachments/assets/950bc434-de05-41ba-8e32-dbb845e175d9" />
 
 ### View 2 - Desk (Current)
 The second view is the desk. Here, players will find the patient form, which provides client details, a text description of their problem, and a field for entering a treatment plan. The Grimoire is now a small journal, which makes it draggable, adding some tactility for players.
@@ -55,6 +70,8 @@ The third view is the herb wall. Like the previous foraging phase, players drag 
 
 <img width="933" height="525" alt="HerbWall1" src="https://github.com/user-attachments/assets/36a0c12e-8c5d-4fad-ab9b-52c210a06c54" />
 <img width="933" height="525" alt="HerbWall2" src="https://github.com/user-attachments/assets/4b7b30c3-3312-483d-a360-e4b2670558e4" />
+<img width="1280" height="753" alt="image" src="https://github.com/user-attachments/assets/d99d7c00-3fdc-4f9b-b98d-784dd80bfdf6" />
+
 
 ### Results Screen
 The results screen, which determines whether the player cured or did not cure the client. It includes a photo of the client's current state (indicating whether the ailment has taken over) and a short description.
@@ -62,6 +79,8 @@ The results screen, which determines whether the player cured or did not cure th
 <img width="933" height="525" alt="Results1" src="https://github.com/user-attachments/assets/a7e2aa13-b83d-41e4-8764-906a9e4bd654" />
 <img width="933" height="525" alt="Results2" src="https://github.com/user-attachments/assets/d82a170c-074c-4a0f-bb3a-772d129c636b" />
 <img width="988" height="266" alt="Results3" src="https://github.com/user-attachments/assets/6ee61489-1459-4abe-aab9-c788907244cf" />
+<img width="1536" height="864" alt="image" src="https://github.com/user-attachments/assets/ec78c809-4681-4104-9c24-634c17f87cbe" />
+
 
 ***
 
