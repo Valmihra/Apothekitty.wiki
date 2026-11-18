@@ -33,7 +33,7 @@ This reference is not a strict guideline, as some ailments may require different
 * Fill with colour from chosen palettes (or a cohesive colour). 
 * Hard shade with a darker tone of the chosen colour and set to 80% opacity.
 * Add depth with airbrush.
-* To achieve high contrast shading (as pictured below), use Digi Pixel Shader (Procreate), Spray Large (Clip Studio Paint), or a soft brush with the “Dissolve” blending mode (Photoshop).
+* To achieve high contrast shading (as pictured above), use Digi Pixel Shader (Procreate), Spray Large (Clip Studio Paint), or a soft brush with the “Dissolve” blending mode (Photoshop).
 
 *** 
 # Size Guide
