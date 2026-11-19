@@ -10,7 +10,8 @@ Additional aspects of Yarnball Studio's Press Kit include the following:
 
 Check it out [here](https://impress.games/press-kit/yarnball-studio).
 
-# Additional Information
+# Itch.io 
+
 Apothekitty's official Itch.io page! Dedicated developer blog posts, project information, and updates are on this page. 
 
 Check it out [here!](https://yarnballstudio.itch.io/apothekitty).
