@@ -17,4 +17,5 @@
 - [Flowcharts](https://github.com/Valmihra/Apothekitty/wiki/Flowcharts)
 - [Asset List](https://github.com/Valmihra/Apothekitty/wiki/Asset-List) 
 - [Testing](https://github.com/Valmihra/Apothekitty/wiki/Testing)
+- [Press Kit](https://github.com/Valmihra/Apothekitty/wiki/Press-Kit)
 - [Post Mortems](https://github.com/Valmihra/Apothekitty/wiki/Post-Mortems)
