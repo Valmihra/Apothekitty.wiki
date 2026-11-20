@@ -30,6 +30,7 @@
 * Strong visual direction this semester - the environment and the characters fit harmoniously together, and I feel like we reached our target inspirations (mood boards).
 * Resilient in the face of stress with last minute bugs, found a workaround within a night.
 * Consistent branding, fully decked out Itch page, and regular devlogs!
+* Everyone had at least one or two blog posts each, and submitted content for Thalia to post!
 * Music and SFX really elevated Apothekitty, we feel lucky and grateful that Arran picked our project.
 * We were able to more accurately figure out a way to implement herb recipes in a way that was less confusing for the player (though we could improve it even more, it’s far better than Semester 1). 
 * Playtesting was consistently done, whether internally or externally, and that let us pick up on issues and improve on things at a faster rate.
