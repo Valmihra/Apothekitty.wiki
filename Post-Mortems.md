@@ -59,7 +59,23 @@
 
 ***
 # Showcase
-(what went good, what went bad, what could have been done differently)
+This postmortem combines LBG and the Murdoch Danjoo showcase.
+
+### What went well:
+* We pulled in new and returning players, and the feedback was very positive.
+* Compared to previous testing data, players were quickly picking up mechanics, which has been a struggle in the past.
+* People interacted with the items on our booth, we handed out some business cards, and got interviewed!
+* Majority of players completed the tutorial and were able to cure Jimothy as well!
+
+### What did not go well: 
+* We were quite awkward at first, kind of just standing around the table a bit shy. 
+* A few bugs still popped up! On a positive note, these often presented early into the tutorial and were gone after a reset.
+* We also had no sound for the first two playtests, but this was a hardware fault rather than anything to do with our project.
+* We were also overly pedantic with the table setup, which lead us to being 5 minutes late after set-up concluded.
+
+### What we would do differently:
+* Now that we're a bit more used to showing our game in public, we won't be so shy.
+* Clear content warnings for next time. We had a lot of kids coming up to play our game, which isn't ideal as we have some scary imagery.
 
 ***
 
