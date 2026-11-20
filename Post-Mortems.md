@@ -49,7 +49,12 @@
 * Gem's personal: Time management and communication issues, there was some difficulty managing tasks between this unit, other units and personal responsibilities. I also didn’t keep up on the Discord server to the same level as the others. I often fell behind on issues being reported or discussed because of it. 
 
 ### What we would do differently:
-
+* More thorough and structured playtesting. We could more accurately figure out ways to fill in the gaps between in-game communication and the player’s understanding, ensuring that interpretation matches the intended end goal. The aforementioned bugs were also only caught after playing the game twice, even though they were present in the previous build.
+* Frequently comparing the build and design wiki to ensure the game was adhering to our original vision.
+* Changing the timeline and some deadlines now we have a better understanding of how long things take and how the team works individually. Some of us had more time, and others not enough.
+* More thorough research and reference gathering for specific topics and areas we struggled with so the work would be more consistent and to a higher quality.  
+* You can’t ever predict misunderstandings, but perhaps we could have avoided some of them by preemptively checking to ensure that everyone was understanding the tasks and game elements in the same way? Maybe a discussion segment during the relevant meetings?
+* Gem's personal: I would also try harder to keep up on the Discord and be more active on online discussions. 
 
 ***
 # Showcase
