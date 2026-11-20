@@ -25,7 +25,32 @@
 
 ***
 # Semester 2
-(what went good, what went bad, what could have been done differently)
+### What went well:
+* The team still gets along great!
+* Strong visual direction this semester - the environment and the characters fit harmoniously together, and I feel like we reached our target inspirations (mood boards).
+* Resilient in the face of stress with last minute bugs, found a workaround within a night.
+* Consistent branding, fully decked out Itch page, and regular devlogs!
+* Music and SFX really elevated Apothekitty, we feel lucky and grateful that Arran picked our project.
+* We were able to more accurately figure out a way to implement herb recipes in a way that was less confusing for the player (though we could improve it even more, it’s far better than Semester 1). 
+* Playtesting was consistently done, whether internally or externally, and that let us pick up on issues and improve on things at a faster rate.
+* We had a lot more people participate in playtests and the feedback collected was much more helpful overall, contributing to a lot of changes made to the game.
+* New and returning players understood the mechanics way better, and many were able to cure at least half the patients. 
+* Entire team worked diligently throughout the year, and as a result, the second semester’s MVP was a significant improvement on the vertical slice, with better systems and more intuitive play.
+* The team's communication was consistent with last semester's level and everything ran smoothly because of it. 
+
+### What did not go so well:
+* A few sudden bugs appeared the night before LBG, such as broken pop ups and issues with starting a game from a save/new game without quitting the application, which suggests that our playtesting methods could have been improved or expanded on.
+* Some of our in-class playtesting sessions felt a little directionless at times. 
+* Improvements for visual consistencies were needed (eg. On patient form the size is referred to as ‘S,M,L’ while on the Botanical Codex notes, they were referenced as different sized animal icons. The lack of consistent symbols may have caused confusion).
+* While for the most part, our communication felt great, we did run into a few misunderstandings that potentially impacted the production process. We resolved these quickly every time, but maybe we could have avoided some of them?
+* Neglecting the issue tracker at times - however, this has improved over the past month!
+* We asked for art and UI feedback quite late into the semester, which required some last minute tweaks to assets.
+* Lots of growing pains with figuring out systems and we were quite pedantic at times - however, designing a balanced puzzle game can be a hard feat.
+* Gem's personal: Time management and communication issues, there was some difficulty managing tasks between this unit, other units and personal responsibilities. I also didn’t keep up on the Discord server to the same level as the others. I often fell behind on issues being reported or discussed because of it. 
+
+### What we would do differently:
+
+
 ***
 # Showcase
 (what went good, what went bad, what could have been done differently)
