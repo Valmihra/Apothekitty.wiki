@@ -14,13 +14,13 @@ Link to [Testing Google Form](https://forms.gle/8GfgxdqRYAxF3m3m7)
 **Note:** Results received will be submitted here after testing is complete.  <img width="20" height="20" alt="a56d4efc" src="https://github.com/user-attachments/assets/ff3df6e7-0147-4df7-9f3c-4548f7d4df38" />
 
 ## Testing Results
-**Semester 1**
+### **Semester 1**
 
 Total Test Count: 17
 
 Forms Completed Total: 14
 
-Total Cured/Not Cured: 3/13
+Total Cured/Not Cured: 3/13 _(20% winrate)_
 
 
 **Summarised Google Form Response Data:**
@@ -64,7 +64,29 @@ confusion and hesitation towards most Testers. Confusion was further
 present when completing Testing due to the result screen reset bug and 
 lack of confirmation in-game whether the testing was done or not. 
 
-**Semester 2**
+### **Semester 2**
+
+Total Test Count: 10
+
+Forms Completed: 9
+
+Total Cured/Not Cured: 7/18 _(40% winrate)_
+
+**Summarised Google Form Response Data:**
+
+* Game Genre Experience: 60% Visual Novels, 40% Casual Puzzles, 30% Action/Adventure, Open-World Sandbox, and First-Person Shooters. The majority of players aligned with the Visual Novel genre.
+* Game Session Length: 60% of sessions last 1 - 2 hours; the remaining 40% are longer, around 3 - 4 hours. 
+* Gaming Frequency: 30% play games all the time, 30% rarely play, whilst the remaining 40% play from occasional to frequent. 
+* Client Amount Mechanic: 70% desired client amount to increase by one each proceeding day (2 > 3 > 4 etc.)
+* Additions to Mechanics: 60% desired more tactile elements, such as more draggables, clickables, etc. 40% preferred more lore and NPC interactions. 
+* Grimoire Ailments: 80% want a limited amount of 4 ailments to choose from on the first day. The remaining 20% wished for a limited number of 6 ailments. 
+* Grimoire Mechanic: 100% enjoyed and were satisfied with the ailment-choosing mechanic in the Grimoire. 
+* Future Ailment Ideas: 70% desire to see more infectious diseases (from bacteria, fungi, etc.), 40% desire more mental health disorders, and 30% desire injuries and physical trauma.
+* Herb Answers: 70% want to see the herb answers on the results screen; 30% prefer them after the current patient, before the next patient (if there is one). 
+* Probable ESRB Rating: 70% believe Apothekitty aligns best with the M rating - not recommended for children under the age of 15 without parental supervision. The remaining 30% either recommend PG or G.
+* Common Bug Categories: 60% had issues and complications in the following areas: Window/UI pop-ups, text/dialogue, herb guide/grimoire.
+
+**NOTE:** These issues are currently under review, but it's important to keep in mind that more issues in these areas may arise in the future.
 
 ***
 [Home](https://github.com/Valmihra/Apothekitty/wiki) 
